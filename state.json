@@ -5,7 +5,7 @@
    {
     "t": "2026-11-30T07:54:00+00:00",
     "status": "pending",
-    "attempts": 0
+    "attempts": 1
    },
    {
     "t": "2026-11-30T09:51:00+00:00",
@@ -4857,213 +4857,213 @@
  ],
  "imported_done": true,
  "peers": {
-  "fetched_at": "2026-11-28T04:56:02.215326+00:00",
+  "fetched_at": "2026-11-30T09:53:50.300109+00:00",
   "ok": [
    "memes@lemmy.world",
    "me_irl@lemmy.world",
    "memes@lemmy.ml"
   ],
-  "n": 84,
+  "n": 81,
   "best": [
    {
     "u": "memes",
-    "er": 1421,
+    "er": 1451,
     "cap": "the illusion of democracy in capitalism",
     "t": "2026-11-25T12:45:43.412086Z",
     "type": "IMAGE",
-    "rel": 6.499
+    "rel": 6.827
    },
    {
     "u": "memes",
-    "er": 1593,
+    "er": 1640,
     "cap": "What's the most unusual salad you've seen?",
     "t": "2026-11-26T14:30:17.128619Z",
     "type": "IMAGE",
-    "rel": 4.137
+    "rel": 3.748
    },
    {
     "u": "memes",
-    "er": 1464,
+    "er": 783,
+    "cap": "The irony is lost on them",
+    "t": "2026-11-29T05:50:18.442444Z",
+    "type": "IMAGE",
+    "rel": 3.684
+   },
+   {
+    "u": "memes",
+    "er": 1477,
     "cap": "Barely a winter anymore",
     "t": "2026-11-26T02:31:53.114497Z",
     "type": "IMAGE",
-    "rel": 3.802
+    "rel": 3.376
    },
    {
     "u": "memes",
-    "er": 781,
-    "cap": "IOF",
-    "t": "2026-11-21T11:01:59.203230Z",
-    "type": "IMAGE",
-    "rel": 3.572
-   },
-   {
-    "u": "memes",
-    "er": 575,
+    "er": 617,
     "cap": "forget",
     "t": "2026-11-26T07:39:54.432484Z",
     "type": "IMAGE",
-    "rel": 2.63
-   },
-   {
-    "u": "memes",
-    "er": 866,
-    "cap": "Midwest Snacks",
-    "t": "2026-11-25T01:03:47.560435Z",
-    "type": "IMAGE",
-    "rel": 2.249
-   },
-   {
-    "u": "memes",
-    "er": 841,
-    "cap": "Friendly annual reminder for the US",
-    "t": "2026-11-25T17:58:19.939192Z",
-    "type": "IMAGE",
-    "rel": 2.184
-   },
-   {
-    "u": "memes",
-    "er": 767,
-    "cap": "Sigh",
-    "t": "2026-11-21T17:27:09.065791Z",
-    "type": "IMAGE",
-    "rel": 1.992
-   },
-   {
-    "u": "memes",
-    "er": 752,
-    "cap": "damn",
-    "t": "2026-11-23T19:22:59.076215Z",
-    "type": "IMAGE",
-    "rel": 1.953
-   },
-   {
-    "u": "memes",
-    "er": 419,
-    "cap": "Patron saint of historical materialism",
-    "t": "2026-11-22T20:19:26.316937Z",
-    "type": "IMAGE",
-    "rel": 1.916
+    "rel": 2.903
    },
    {
     "u": "me_irl",
-    "er": 502,
+    "er": 503,
     "cap": "Me_irl",
     "t": "2026-11-24T05:55:23.371940Z",
     "type": "IMAGE",
-    "rel": 1.838
+    "rel": 2.356
    },
    {
     "u": "memes",
-    "er": 675,
+    "er": 940,
+    "cap": "Dammit",
+    "t": "2026-11-28T12:40:48.015265Z",
+    "type": "IMAGE",
+    "rel": 2.148
+   },
+   {
+    "u": "memes",
+    "er": 897,
+    "cap": "...",
+    "t": "2026-11-28T18:42:14.237717Z",
+    "type": "IMAGE",
+    "rel": 2.05
+   },
+   {
+    "u": "memes",
+    "er": 875,
+    "cap": "Midwest Snacks",
+    "t": "2026-11-25T01:03:47.560435Z",
+    "type": "IMAGE",
+    "rel": 2.0
+   },
+   {
+    "u": "memes",
+    "er": 848,
+    "cap": "Friendly annual reminder for the US",
+    "t": "2026-11-25T17:58:19.939192Z",
+    "type": "IMAGE",
+    "rel": 1.938
+   },
+   {
+    "u": "memes",
+    "er": 754,
+    "cap": "damn",
+    "t": "2026-11-23T19:22:59.076215Z",
+    "type": "IMAGE",
+    "rel": 1.723
+   },
+   {
+    "u": "memes",
+    "er": 706,
+    "cap": "Therapy makes you stronger",
+    "t": "2026-11-28T15:48:55.275420Z",
+    "type": "IMAGE",
+    "rel": 1.614
+   },
+   {
+    "u": "memes",
+    "er": 678,
     "cap": "Thoughts on this controversial meme?",
     "t": "2026-11-25T15:07:38.228119Z",
     "type": "IMAGE",
-    "rel": 1.753
+    "rel": 1.55
    },
    {
     "u": "memes",
-    "er": 643,
-    "cap": "btw don't get a big TV it's a spy",
-    "t": "2026-11-26T05:50:34.544097Z",
-    "type": "IMAGE",
-    "rel": 1.67
-   },
-   {
-    "u": "me_irl",
-    "er": 456,
-    "cap": "Me_irl",
-    "t": "2026-11-22T05:55:28.625579Z",
-    "type": "IMAGE",
-    "rel": 1.669
-   },
-   {
-    "u": "memes",
-    "er": 638,
+    "er": 660,
     "cap": "Gracias Giving",
     "t": "2026-11-26T23:39:06.831083Z",
     "type": "IMAGE",
-    "rel": 1.657
-   },
-   {
-    "u": "me_irl",
-    "er": 406,
-    "cap": "Me_irl",
-    "t": "2026-11-21T05:55:22.040029Z",
-    "type": "IMAGE",
-    "rel": 1.486
-   },
-   {
-    "u": "me_irl",
-    "er": 398,
-    "cap": "me\ud83c\udf6airl",
-    "t": "2026-11-22T22:00:37.142830Z",
-    "type": "IMAGE",
-    "rel": 1.457
+    "rel": 1.508
    },
    {
     "u": "memes",
-    "er": 526,
-    "cap": "Jensen the white has returned",
-    "t": "2026-11-23T15:04:31.252568Z",
+    "er": 654,
+    "cap": "btw don't get a big TV it's a spy",
+    "t": "2026-11-26T05:50:34.544097Z",
     "type": "IMAGE",
-    "rel": 1.366
+    "rel": 1.495
    },
    {
     "u": "memes",
-    "er": 498,
-    "cap": "AI obsessed managers",
-    "t": "2026-11-22T20:11:43.269198Z",
-    "type": "IMAGE",
-    "rel": 1.293
-   },
-   {
-    "u": "memes",
-    "er": 280,
+    "er": 288,
     "cap": "Don't miss it!",
     "t": "2026-11-26T08:58:47.440480Z",
     "type": "IMAGE",
-    "rel": 1.281
+    "rel": 1.355
    },
    {
-    "u": "memes",
-    "er": 489,
-    "cap": "Chat GPT 0118 999 881 999 119 725... 3",
-    "t": "2026-11-22T15:47:11.015157Z",
+    "u": "me_irl",
+    "er": 285,
+    "cap": "Me_irl",
+    "t": "2026-11-29T05:45:09.307053Z",
     "type": "IMAGE",
-    "rel": 1.27
+    "rel": 1.335
    },
    {
     "u": "memes",
-    "er": 489,
-    "cap": "Anyone got any scratch-fix?",
-    "t": "2026-11-24T01:17:25.313817Z",
+    "er": 283,
+    "cap": "baby shoes for sale!",
+    "t": "2026-11-27T13:02:10.568388Z",
     "type": "IMAGE",
-    "rel": 1.27
+    "rel": 1.331
    },
    {
-    "u": "memes",
-    "er": 466,
-    "cap": "The struggle",
-    "t": "2026-11-23T15:40:04.241913Z",
+    "u": "me_irl",
+    "er": 278,
+    "cap": "Me_irl",
+    "t": "2026-11-25T05:55:27.918574Z",
     "type": "IMAGE",
-    "rel": 1.21
+    "rel": 1.302
    },
    {
     "u": "memes",
-    "er": 264,
+    "er": 549,
+    "cap": "Dark magic",
+    "t": "2026-11-28T15:02:04.089519Z",
+    "type": "IMAGE",
+    "rel": 1.255
+   },
+   {
+    "u": "memes",
+    "er": 265,
     "cap": "nope.",
     "t": "2026-11-23T17:18:27.711050Z",
     "type": "IMAGE",
-    "rel": 1.207
+    "rel": 1.247
+   },
+   {
+    "u": "me_irl",
+    "er": 262,
+    "cap": "me_irl",
+    "t": "2026-11-24T01:19:29.924586Z",
+    "type": "IMAGE",
+    "rel": 1.227
    },
    {
     "u": "memes",
-    "er": 455,
-    "cap": "Dew it",
-    "t": "2026-11-26T14:31:49.754285Z",
+    "er": 527,
+    "cap": "Jensen the white has returned",
+    "t": "2026-11-23T15:04:31.252568Z",
     "type": "IMAGE",
-    "rel": 1.182
+    "rel": 1.205
+   },
+   {
+    "u": "memes",
+    "er": 491,
+    "cap": "Anyone got any scratch-fix?",
+    "t": "2026-11-24T01:17:25.313817Z",
+    "type": "IMAGE",
+    "rel": 1.122
+   },
+   {
+    "u": "memes",
+    "er": 476,
+    "cap": "Did his homework",
+    "t": "2026-11-29T14:58:48.666753Z",
+    "type": "IMAGE",
+    "rel": 1.088
    }
   ],
   "worst": [
@@ -5073,15 +5073,7 @@
     "cap": "Normative to 8% of the population according to the FBI",
     "t": "2026-11-25T19:01:45.261830Z",
     "type": "IMAGE",
-    "rel": 0.008
-   },
-   {
-    "u": "memes",
-    "er": 3,
-    "cap": "Boys vs. Girls",
-    "t": "2026-11-28T04:12:41.061089Z",
-    "type": "IMAGE",
-    "rel": 0.014
+    "rel": 0.007
    },
    {
     "u": "memes",
@@ -5089,21 +5081,37 @@
     "cap": "Text on tect",
     "t": "2026-11-25T16:17:47.617513Z",
     "type": "IMAGE",
-    "rel": 0.031
+    "rel": 0.027
    },
    {
     "u": "memes",
-    "er": 16,
-    "cap": "Private businesses can solve all societal problems, except ensuring everyone gets quality education, protecting copyright for everyone, and giving everyone the opportunity to have at least eight child",
-    "t": "2026-11-27T04:23:52.955873Z",
+    "er": 12,
+    "cap": "recreation of a bumper sticker i saw in a dream months ago",
+    "t": "2026-11-28T15:43:55.265224Z",
     "type": "IMAGE",
-    "rel": 0.073
+    "rel": 0.056
    },
    {
     "u": "memes",
     "er": 29,
     "cap": "Life pro-strats",
     "t": "2026-11-24T01:25:04.070756Z",
+    "type": "IMAGE",
+    "rel": 0.066
+   },
+   {
+    "u": "memes",
+    "er": 14,
+    "cap": "Plant core",
+    "t": "2026-11-30T07:15:33.282356Z",
+    "type": "IMAGE",
+    "rel": 0.066
+   },
+   {
+    "u": "memes",
+    "er": 16,
+    "cap": "Private businesses can solve all societal problems, except ensuring everyone gets quality education, protecting copyright for everyone, and giving everyone the opportunity to have at least eight child",
+    "t": "2026-11-27T04:23:52.955873Z",
     "type": "IMAGE",
     "rel": 0.075
    },
@@ -5113,31 +5121,15 @@
     "cap": "It obvious when you think it do but it done not",
     "t": "2026-11-23T21:07:51.982158Z",
     "type": "IMAGE",
-    "rel": 0.091
+    "rel": 0.08
    },
    {
     "u": "memes",
-    "er": 39,
-    "cap": "Never Give up",
-    "t": "2026-11-28T00:33:06.229082Z",
-    "type": "IMAGE",
-    "rel": 0.101
-   },
-   {
-    "u": "memes",
-    "er": 24,
+    "er": 30,
     "cap": "AI Hallucinations",
     "t": "2026-11-27T16:52:13.715812Z",
     "type": "IMAGE",
-    "rel": 0.11
-   },
-   {
-    "u": "memes",
-    "er": 52,
-    "cap": "The day you're old enough to realize that your Great Aunt Maggie and Grandma Margaret are the same person",
-    "t": "2026-11-23T00:50:43.744081Z",
-    "type": "IMAGE",
-    "rel": 0.135
+    "rel": 0.141
    },
    {
     "u": "memes",
@@ -5145,15 +5137,15 @@
     "cap": "Fascism everywhere",
     "t": "2026-11-24T06:33:38.406716Z",
     "type": "IMAGE",
-    "rel": 0.151
+    "rel": 0.155
    },
    {
     "u": "memes",
-    "er": 44,
-    "cap": "These majestic creatures can be seen on the horizon.",
-    "t": "2026-11-24T20:45:43.632042Z",
+    "er": 75,
+    "cap": "The subtlety of AI discourse on Lemmy",
+    "t": "2026-11-28T19:27:45.376788Z",
     "type": "IMAGE",
-    "rel": 0.201
+    "rel": 0.171
    },
    {
     "u": "memes",
@@ -5161,39 +5153,47 @@
     "cap": "Minecraft.",
     "t": "2026-11-24T09:06:12.328808Z",
     "type": "IMAGE",
-    "rel": 0.201
+    "rel": 0.207
    },
    {
     "u": "memes",
-    "er": 87,
-    "cap": "I hate living on a world with almost eight billion untermensch fucks, the four-hundred porn actresses and models I am allured by, and myself, the most compassionate of all beings on this planet",
-    "t": "2026-11-22T21:04:57.425574Z",
+    "er": 47,
+    "cap": "These majestic creatures can be seen on the horizon.",
+    "t": "2026-11-24T20:45:43.632042Z",
     "type": "IMAGE",
-    "rel": 0.226
-   },
-   {
-    "u": "me_irl",
-    "er": 73,
-    "cap": "Me_irl",
-    "t": "2026-11-26T05:55:29.808753Z",
-    "type": "IMAGE",
-    "rel": 0.267
+    "rel": 0.221
    },
    {
     "u": "memes",
-    "er": 111,
+    "er": 105,
+    "cap": "Never Give up",
+    "t": "2026-11-28T00:33:06.229082Z",
+    "type": "IMAGE",
+    "rel": 0.24
+   },
+   {
+    "u": "memes",
+    "er": 53,
+    "cap": "Almost like they benefit from confusing private property with personal property",
+    "t": "2026-11-30T05:00:53.213372Z",
+    "type": "IMAGE",
+    "rel": 0.249
+   },
+   {
+    "u": "memes",
+    "er": 113,
     "cap": "How companies fusing should be done (if at all)",
     "t": "2026-11-24T13:37:52.995635Z",
     "type": "IMAGE",
-    "rel": 0.288
+    "rel": 0.258
    }
   ],
   "by_len": {
-   "very short caption": 0.99,
-   "short caption": 1.11
+   "very short caption": 1.03,
+   "short caption": 0.97
   },
   "by_start": {
-   "other opening": 1.01
+   "other opening": 1.02
   }
  },
  "news_used": [

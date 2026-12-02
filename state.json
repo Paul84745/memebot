@@ -5,7 +5,7 @@
    {
     "t": "2026-12-02T11:18:00+00:00",
     "status": "pending",
-    "attempts": 0
+    "attempts": 1
    },
    {
     "t": "2026-12-02T12:14:00+00:00",
@@ -4858,149 +4858,164 @@
  ],
  "imported_done": true,
  "peers": {
-  "fetched_at": "2026-11-30T09:53:50.300109+00:00",
+  "fetched_at": "2026-12-02T11:19:24.129048+00:00",
   "ok": [
    "memes@lemmy.world",
-   "me_irl@lemmy.world",
    "memes@lemmy.ml"
   ],
-  "n": 81,
+  "n": 65,
   "best": [
    {
     "u": "memes",
-    "er": 1451,
+    "er": 1460,
     "cap": "the illusion of democracy in capitalism",
     "t": "2026-11-25T12:45:43.412086Z",
     "type": "IMAGE",
-    "rel": 6.827
+    "rel": 5.923
    },
    {
     "u": "memes",
-    "er": 1640,
-    "cap": "What's the most unusual salad you've seen?",
-    "t": "2026-11-26T14:30:17.128619Z",
-    "type": "IMAGE",
-    "rel": 3.748
-   },
-   {
-    "u": "memes",
-    "er": 783,
+    "er": 1112,
     "cap": "The irony is lost on them",
     "t": "2026-11-29T05:50:18.442444Z",
     "type": "IMAGE",
-    "rel": 3.684
+    "rel": 4.511
    },
    {
     "u": "memes",
-    "er": 1477,
+    "er": 1644,
+    "cap": "What's the most unusual salad you've seen?",
+    "t": "2026-11-26T14:30:17.128619Z",
+    "type": "IMAGE",
+    "rel": 3.037
+   },
+   {
+    "u": "memes",
+    "er": 1478,
     "cap": "Barely a winter anymore",
     "t": "2026-11-26T02:31:53.114497Z",
     "type": "IMAGE",
-    "rel": 3.376
+    "rel": 2.73
    },
    {
     "u": "memes",
-    "er": 617,
+    "er": 615,
     "cap": "forget",
     "t": "2026-11-26T07:39:54.432484Z",
     "type": "IMAGE",
-    "rel": 2.903
-   },
-   {
-    "u": "me_irl",
-    "er": 503,
-    "cap": "Me_irl",
-    "t": "2026-11-24T05:55:23.371940Z",
-    "type": "IMAGE",
-    "rel": 2.356
+    "rel": 2.495
    },
    {
     "u": "memes",
-    "er": 940,
-    "cap": "Dammit",
-    "t": "2026-11-28T12:40:48.015265Z",
+    "er": 605,
+    "cap": "Paperclip",
+    "t": "2026-12-01T13:58:21.874174Z",
     "type": "IMAGE",
-    "rel": 2.148
+    "rel": 2.454
    },
    {
     "u": "memes",
-    "er": 897,
+    "er": 1266,
+    "cap": "What are the ones near you like?",
+    "t": "2026-11-30T07:04:03.324377Z",
+    "type": "IMAGE",
+    "rel": 2.339
+   },
+   {
+    "u": "memes",
+    "er": 1053,
     "cap": "...",
     "t": "2026-11-28T18:42:14.237717Z",
     "type": "IMAGE",
-    "rel": 2.05
+    "rel": 1.945
    },
    {
     "u": "memes",
-    "er": 875,
-    "cap": "Midwest Snacks",
-    "t": "2026-11-25T01:03:47.560435Z",
+    "er": 954,
+    "cap": "Dammit",
+    "t": "2026-11-28T12:40:48.015265Z",
     "type": "IMAGE",
-    "rel": 2.0
+    "rel": 1.762
    },
    {
     "u": "memes",
-    "er": 848,
+    "er": 853,
+    "cap": "she's never had to get a code from her authenticator app",
+    "t": "2026-12-01T09:04:19.660178Z",
+    "type": "IMAGE",
+    "rel": 1.576
+   },
+   {
+    "u": "memes",
+    "er": 849,
     "cap": "Friendly annual reminder for the US",
     "t": "2026-11-25T17:58:19.939192Z",
     "type": "IMAGE",
-    "rel": 1.938
+    "rel": 1.568
    },
    {
     "u": "memes",
-    "er": 754,
-    "cap": "damn",
-    "t": "2026-11-23T19:22:59.076215Z",
+    "er": 777,
+    "cap": "Seriously tho, I hate when people do the \"we\" thing!",
+    "t": "2026-11-30T23:59:27.287966Z",
     "type": "IMAGE",
-    "rel": 1.723
+    "rel": 1.435
    },
    {
     "u": "memes",
-    "er": 706,
+    "er": 720,
     "cap": "Therapy makes you stronger",
     "t": "2026-11-28T15:48:55.275420Z",
     "type": "IMAGE",
-    "rel": 1.614
+    "rel": 1.33
    },
    {
     "u": "memes",
-    "er": 678,
+    "er": 677,
     "cap": "Thoughts on this controversial meme?",
     "t": "2026-11-25T15:07:38.228119Z",
     "type": "IMAGE",
-    "rel": 1.55
+    "rel": 1.251
    },
    {
     "u": "memes",
-    "er": 660,
+    "er": 665,
     "cap": "Gracias Giving",
     "t": "2026-11-26T23:39:06.831083Z",
     "type": "IMAGE",
-    "rel": 1.508
+    "rel": 1.228
    },
    {
     "u": "memes",
-    "er": 654,
+    "er": 664,
     "cap": "btw don't get a big TV it's a spy",
     "t": "2026-11-26T05:50:34.544097Z",
     "type": "IMAGE",
-    "rel": 1.495
+    "rel": 1.227
    },
    {
     "u": "memes",
-    "er": 288,
+    "er": 663,
+    "cap": "It's uncanny",
+    "t": "2026-11-30T15:12:12.998043Z",
+    "type": "IMAGE",
+    "rel": 1.225
+   },
+   {
+    "u": "memes",
+    "er": 291,
     "cap": "Don't miss it!",
     "t": "2026-11-26T08:58:47.440480Z",
     "type": "IMAGE",
-    "rel": 1.355
+    "rel": 1.18
    },
    {
-    "u": "me_irl",
-    "er": 285,
-    "cap": "Me_irl",
-    "t": "2026-11-29T05:45:09.307053Z",
+    "u": "memes",
+    "er": 629,
+    "cap": "Good imagination",
+    "t": "2026-12-01T12:27:19.179077Z",
     "type": "IMAGE",
-    "rel": 1.335
+    "rel": 1.162
    },
    {
     "u": "memes",
@@ -5008,73 +5023,65 @@
     "cap": "baby shoes for sale!",
     "t": "2026-11-27T13:02:10.568388Z",
     "type": "IMAGE",
-    "rel": 1.331
-   },
-   {
-    "u": "me_irl",
-    "er": 278,
-    "cap": "Me_irl",
-    "t": "2026-11-25T05:55:27.918574Z",
-    "type": "IMAGE",
-    "rel": 1.302
+    "rel": 1.148
    },
    {
     "u": "memes",
-    "er": 549,
+    "er": 558,
     "cap": "Dark magic",
     "t": "2026-11-28T15:02:04.089519Z",
     "type": "IMAGE",
-    "rel": 1.255
+    "rel": 1.031
    },
    {
     "u": "memes",
-    "er": 265,
-    "cap": "nope.",
-    "t": "2026-11-23T17:18:27.711050Z",
-    "type": "IMAGE",
-    "rel": 1.247
-   },
-   {
-    "u": "me_irl",
-    "er": 262,
-    "cap": "me_irl",
-    "t": "2026-11-24T01:19:29.924586Z",
-    "type": "IMAGE",
-    "rel": 1.227
-   },
-   {
-    "u": "memes",
-    "er": 527,
-    "cap": "Jensen the white has returned",
-    "t": "2026-11-23T15:04:31.252568Z",
-    "type": "IMAGE",
-    "rel": 1.205
-   },
-   {
-    "u": "memes",
-    "er": 491,
-    "cap": "Anyone got any scratch-fix?",
-    "t": "2026-11-24T01:17:25.313817Z",
-    "type": "IMAGE",
-    "rel": 1.122
-   },
-   {
-    "u": "memes",
-    "er": 476,
+    "er": 547,
     "cap": "Did his homework",
     "t": "2026-11-29T14:58:48.666753Z",
     "type": "IMAGE",
-    "rel": 1.088
+    "rel": 1.01
+   },
+   {
+    "u": "memes",
+    "er": 246,
+    "cap": "No thank you for your service",
+    "t": "2026-12-01T14:03:08.058208Z",
+    "type": "IMAGE",
+    "rel": 0.998
+   },
+   {
+    "u": "memes",
+    "er": 523,
+    "cap": "How much do you get into the holiday spirit each year?",
+    "t": "2026-12-01T14:56:03.572676Z",
+    "type": "IMAGE",
+    "rel": 0.966
+   },
+   {
+    "u": "memes",
+    "er": 231,
+    "cap": "Pepsi is one of the closest things we have to a real life mega corporation",
+    "t": "2026-11-27T17:22:30.879853Z",
+    "type": "IMAGE",
+    "rel": 0.937
    }
   ],
   "worst": [
+   {
+    "u": "memes",
+    "er": 1,
+    "cap": "The Most Important Decision You Can Make [DO NOT ACCEPT]",
+    "t": "2026-12-02T04:02:42.002297Z",
+    "type": "IMAGE",
+    "rel": 0.004
+   },
    {
     "u": "memes",
     "er": 3,
     "cap": "Normative to 8% of the population according to the FBI",
     "t": "2026-11-25T19:01:45.261830Z",
     "type": "IMAGE",
-    "rel": 0.007
+    "rel": 0.006
    },
    {
     "u": "memes",
@@ -5082,7 +5089,7 @@
     "cap": "Text on tect",
     "t": "2026-11-25T16:17:47.617513Z",
     "type": "IMAGE",
-    "rel": 0.027
+    "rel": 0.022
    },
    {
     "u": "memes",
@@ -5090,23 +5097,7 @@
     "cap": "recreation of a bumper sticker i saw in a dream months ago",
     "t": "2026-11-28T15:43:55.265224Z",
     "type": "IMAGE",
-    "rel": 0.056
-   },
-   {
-    "u": "memes",
-    "er": 29,
-    "cap": "Life pro-strats",
-    "t": "2026-11-24T01:25:04.070756Z",
-    "type": "IMAGE",
-    "rel": 0.066
-   },
-   {
-    "u": "memes",
-    "er": 14,
-    "cap": "Plant core",
-    "t": "2026-11-30T07:15:33.282356Z",
-    "type": "IMAGE",
-    "rel": 0.066
+    "rel": 0.049
    },
    {
     "u": "memes",
@@ -5114,15 +5105,7 @@
     "cap": "Private businesses can solve all societal problems, except ensuring everyone gets quality education, protecting copyright for everyone, and giving everyone the opportunity to have at least eight child",
     "t": "2026-11-27T04:23:52.955873Z",
     "type": "IMAGE",
-    "rel": 0.075
-   },
-   {
-    "u": "memes",
-    "er": 35,
-    "cap": "It obvious when you think it do but it done not",
-    "t": "2026-11-23T21:07:51.982158Z",
-    "type": "IMAGE",
-    "rel": 0.08
+    "rel": 0.065
    },
    {
     "u": "memes",
@@ -5130,71 +5113,87 @@
     "cap": "AI Hallucinations",
     "t": "2026-11-27T16:52:13.715812Z",
     "type": "IMAGE",
-    "rel": 0.141
+    "rel": 0.122
    },
    {
     "u": "memes",
-    "er": 33,
-    "cap": "Fascism everywhere",
-    "t": "2026-11-24T06:33:38.406716Z",
-    "type": "IMAGE",
-    "rel": 0.155
-   },
-   {
-    "u": "memes",
-    "er": 75,
+    "er": 90,
     "cap": "The subtlety of AI discourse on Lemmy",
     "t": "2026-11-28T19:27:45.376788Z",
     "type": "IMAGE",
-    "rel": 0.171
+    "rel": 0.166
    },
    {
     "u": "memes",
-    "er": 44,
-    "cap": "Minecraft.",
-    "t": "2026-11-24T09:06:12.328808Z",
+    "er": 43,
+    "cap": "Plant core",
+    "t": "2026-11-30T07:15:33.282356Z",
+    "type": "IMAGE",
+    "rel": 0.174
+   },
+   {
+    "u": "memes",
+    "er": 109,
+    "cap": "Never Give up",
+    "t": "2026-11-28T00:33:06.229082Z",
+    "type": "IMAGE",
+    "rel": 0.201
+   },
+   {
+    "u": "memes",
+    "er": 51,
+    "cap": "We can have a lemon party",
+    "t": "2026-12-01T14:55:25.323072Z",
     "type": "IMAGE",
     "rel": 0.207
    },
    {
     "u": "memes",
-    "er": 47,
-    "cap": "These majestic creatures can be seen on the horizon.",
-    "t": "2026-11-24T20:45:43.632042Z",
+    "er": 138,
+    "cap": "Bismo Funyuns",
+    "t": "2026-11-27T17:47:26.962752Z",
     "type": "IMAGE",
-    "rel": 0.221
+    "rel": 0.255
    },
    {
     "u": "memes",
-    "er": 105,
-    "cap": "Never Give up",
-    "t": "2026-11-28T00:33:06.229082Z",
+    "er": 138,
+    "cap": "Our state of affairs...",
+    "t": "2026-11-25T13:10:15.638381Z",
     "type": "IMAGE",
-    "rel": 0.24
+    "rel": 0.255
    },
    {
     "u": "memes",
-    "er": 53,
-    "cap": "Almost like they benefit from confusing private property with personal property",
-    "t": "2026-11-30T05:00:53.213372Z",
+    "er": 68,
+    "cap": "map of the day",
+    "t": "2026-12-01T14:17:05.541963Z",
     "type": "IMAGE",
-    "rel": 0.249
+    "rel": 0.276
    },
    {
     "u": "memes",
-    "er": 113,
-    "cap": "How companies fusing should be done (if at all)",
-    "t": "2026-11-24T13:37:52.995635Z",
+    "er": 174,
+    "cap": "Happy Thanksgiving y'all",
+    "t": "2026-11-26T16:30:16.435873Z",
     "type": "IMAGE",
-    "rel": 0.258
+    "rel": 0.321
+   },
+   {
+    "u": "memes",
+    "er": 82,
+    "cap": "Things are getting GRUesome, *Homo sapiens*!",
+    "t": "2026-12-01T06:07:39.187519Z",
+    "type": "IMAGE",
+    "rel": 0.333
    }
   ],
   "by_len": {
-   "very short caption": 1.03,
-   "short caption": 0.97
+   "very short caption": 0.94,
+   "short caption": 1.16
   },
   "by_start": {
-   "other opening": 1.02
+   "other opening": 1.01
   }
  },
  "news_used": [

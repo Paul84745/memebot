@@ -30,8 +30,8 @@
    },
    {
     "t": "2026-12-03T19:42:00+00:00",
-    "status": "pending",
-    "attempts": 3,
+    "status": "skipped",
+    "attempts": 4,
     "kind": "story"
    },
    {

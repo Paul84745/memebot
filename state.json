@@ -1,47 +1,47 @@
 {
  "schedule": {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "slots": [
    {
-    "t": "2026-12-03T06:12:00+00:00",
-    "status": "skipped",
+    "t": "2026-12-04T08:15:00+00:00",
+    "status": "pending",
     "attempts": 0
    },
    {
-    "t": "2026-12-03T13:22:52.070442+00:00",
-    "status": "skipped",
-    "attempts": 4,
+    "t": "2026-12-04T10:29:00+00:00",
+    "status": "pending",
+    "attempts": 0
+   },
+   {
+    "t": "2026-12-04T12:33:00+00:00",
+    "status": "pending",
+    "attempts": 0
+   },
+   {
+    "t": "2026-12-04T13:40:00+00:00",
+    "status": "pending",
+    "attempts": 0,
     "kind": "story"
    },
    {
-    "t": "2026-12-03T15:01:00+00:00",
-    "status": "skipped",
-    "attempts": 4
+    "t": "2026-12-04T16:26:00+00:00",
+    "status": "pending",
+    "attempts": 0
    },
    {
-    "t": "2026-12-03T16:35:00+00:00",
-    "status": "skipped",
-    "attempts": 4
+    "t": "2026-12-04T17:07:00+00:00",
+    "status": "pending",
+    "attempts": 0
    },
    {
-    "t": "2026-12-03T18:32:00+00:00",
-    "status": "skipped",
-    "attempts": 4
-   },
-   {
-    "t": "2026-12-03T19:42:00+00:00",
-    "status": "skipped",
-    "attempts": 4,
+    "t": "2026-12-04T19:20:00+00:00",
+    "status": "pending",
+    "attempts": 0,
     "kind": "story"
-   },
-   {
-    "t": "2026-12-03T21:06:00+00:00",
-    "status": "skipped",
-    "attempts": 4
    }
   ],
-  "dump_checked": "2026-12-03",
-  "stories_date": "2026-12-03"
+  "dump_checked": "2026-12-04",
+  "stories_date": "2026-12-04"
  },
  "history": [
   {
@@ -5243,21 +5243,30 @@
   "EPFO WhatsApp service goes viral with 1 crore users in 14 days: How to check PF balance, download passbook"
  ],
  "trends": {
-  "fetched_at": "2026-11-30T23:00:28.122820+00:00",
+  "fetched_at": "2026-12-04T07:37:04.422438+00:00",
   "styles": [
    {
-    "query": "amapiano",
+    "query": "city pop",
     "moods": [
-     "bouncy",
-     "upbeat"
+     "upbeat",
+     "bouncy"
     ],
     "fx": "none"
    },
    {
-    "query": "bollywood pop",
+    "query": "pashto",
     "moods": [
      "upbeat",
-     "wholesome"
+     "bouncy"
+    ],
+    "fx": "none"
+   },
+   {
+    "query": "bollywood",
+    "moods": [
+     "upbeat",
+     "wholesome",
+     "hype"
     ],
     "fx": "none"
    },
@@ -5265,31 +5274,33 @@
     "query": "drill",
     "moods": [
      "hype",
-     "dramatic"
+     "bouncy"
+    ],
+    "fx": "sped_up"
+   },
+   {
+    "query": "lofi",
+    "moods": [
+     "chill",
+     "sad",
+     "wholesome"
+    ],
+    "fx": "none"
+   },
+   {
+    "query": "hyperpop",
+    "moods": [
+     "hype",
+     "upbeat",
+     "bouncy"
     ],
     "fx": "none"
    },
    {
     "query": "phonk",
     "moods": [
-     "chill",
-     "awkward"
-    ],
-    "fx": "none"
-   },
-   {
-    "query": "lofi",
-    "moods": [
-     "chill",
-     "sad"
-    ],
-    "fx": "none"
-   },
-   {
-    "query": "house",
-    "moods": [
-     "upbeat",
-     "bouncy"
+     "hype",
+     "dramatic"
     ],
     "fx": "none"
    },
@@ -5310,17 +5321,9 @@
      "wholesome"
     ],
     "fx": "slowed_reverb"
-   },
-   {
-    "query": "electronic",
-    "moods": [
-     "hype",
-     "upbeat"
-    ],
-    "fx": "sped_up"
    }
   ],
-  "source": "15 headlines"
+  "source": "19 headlines"
  },
  "follow_track": {
   "t": "2026-11-18T20:57:59.841713+00:00",

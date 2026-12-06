@@ -37,7 +37,7 @@
    {
     "t": "2026-12-06T21:34:00+00:00",
     "status": "pending",
-    "attempts": 1,
+    "attempts": 2,
     "kind": "dump"
    }
   ],

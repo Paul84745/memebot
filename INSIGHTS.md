@@ -41,9 +41,9 @@ Score = engagement per 1,000 people reached: a new follower counts 20x a like, a
   - electronic: avg 24.6 (1 posts)
   - funk: avg 21.8 (4 posts)
 
-## Learned from this week's top meme posts (public meme communities) (59 posts from 2 pages)
-- Opening style: other opening x0.98
-- Caption length: very short caption x1.02, short caption x0.94
+## Learned from this week's top meme posts (public meme communities) (58 posts from 2 pages)
+- Opening style: other opening x0.97
+- Caption length: short caption x1.13, very short caption x0.96
 
 ## Best posting times (UTC)
 - 20:00-22:00 (score x1.70)

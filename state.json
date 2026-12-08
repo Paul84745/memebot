@@ -4,29 +4,29 @@
   "slots": [
    {
     "t": "2026-12-08T11:54:00+00:00",
-    "status": "pending",
+    "status": "skipped",
     "attempts": 0
    },
    {
     "t": "2026-12-08T12:47:00+00:00",
-    "status": "pending",
+    "status": "skipped",
     "attempts": 0,
     "kind": "story"
    },
    {
     "t": "2026-12-08T13:38:00+00:00",
-    "status": "pending",
+    "status": "skipped",
     "attempts": 0
    },
    {
     "t": "2026-12-08T15:41:00+00:00",
-    "status": "pending",
+    "status": "skipped",
     "attempts": 0
    },
    {
     "t": "2026-12-08T19:08:00+00:00",
     "status": "pending",
-    "attempts": 0,
+    "attempts": 1,
     "kind": "story"
    },
    {
@@ -4857,222 +4857,230 @@
  ],
  "imported_done": true,
  "peers": {
-  "fetched_at": "2026-12-06T13:31:54.971602+00:00",
+  "fetched_at": "2026-12-08T21:06:51.534488+00:00",
   "ok": [
    "memes@lemmy.world",
    "memes@lemmy.ml"
   ],
-  "n": 58,
+  "n": 59,
   "best": [
    {
     "u": "memes",
-    "er": 1391,
+    "er": 1402,
     "cap": "It is exactly who you are",
     "t": "2026-12-02T13:13:14.140670Z",
     "type": "IMAGE",
-    "rel": 6.121
+    "rel": 6.611
    },
    {
     "u": "memes",
-    "er": 746,
+    "er": 754,
     "cap": "I won't even pirate US propaganda",
     "t": "2026-12-02T19:38:08.273595Z",
     "type": "IMAGE",
-    "rel": 3.283
+    "rel": 3.555
    },
    {
     "u": "memes",
-    "er": 685,
-    "cap": "Paperclip",
-    "t": "2026-12-01T13:58:21.874174Z",
-    "type": "IMAGE",
-    "rel": 3.014
-   },
-   {
-    "u": "memes",
-    "er": 663,
+    "er": 666,
     "cap": "How safe might this make us?",
     "t": "2026-12-02T20:39:30.963238Z",
     "type": "IMAGE",
-    "rel": 2.917
+    "rel": 3.14
    },
    {
     "u": "memes",
-    "er": 1340,
+    "er": 1347,
     "cap": "I can hardly remember names to begin with",
     "t": "2026-12-03T15:50:15.729143Z",
     "type": "IMAGE",
-    "rel": 2.222
+    "rel": 2.612
    },
    {
     "u": "memes",
-    "er": 1277,
-    "cap": "What are the ones near you like?",
-    "t": "2026-11-30T07:04:03.324377Z",
+    "er": 1337,
+    "cap": "Sure grandma, let's get you to bed.",
+    "t": "2026-12-07T14:04:37.755256Z",
     "type": "IMAGE",
-    "rel": 2.118
+    "rel": 2.592
    },
    {
     "u": "memes",
-    "er": 935,
-    "cap": "she's never had to get a code from her authenticator app",
-    "t": "2026-12-01T09:04:19.660178Z",
-    "type": "IMAGE",
-    "rel": 1.551
-   },
-   {
-    "u": "memes",
-    "er": 334,
+    "er": 352,
     "cap": "Freedom of Choice",
     "t": "2026-12-05T04:39:46.631347Z",
     "type": "IMAGE",
-    "rel": 1.47
+    "rel": 1.66
    },
    {
     "u": "memes",
-    "er": 824,
-    "cap": "The good ole days",
-    "t": "2026-12-05T13:39:19.479419Z",
+    "er": 342,
+    "cap": "Do you know what they call fascists in the USA?",
+    "t": "2026-12-07T15:58:57.083017Z",
     "type": "IMAGE",
-    "rel": 1.367
+    "rel": 1.613
    },
    {
     "u": "memes",
-    "er": 804,
-    "cap": "Seriously tho, I hate when people do the \"we\" thing!",
-    "t": "2026-11-30T23:59:27.287966Z",
-    "type": "IMAGE",
-    "rel": 1.333
-   },
-   {
-    "u": "memes",
-    "er": 301,
+    "er": 337,
     "cap": "\ud83e\ude84\ud83c\udff3\ufe0f\u200d\u26a7\ufe0f\u2728",
     "t": "2026-12-05T10:38:41.710035Z",
     "type": "IMAGE",
-    "rel": 1.325
+    "rel": 1.589
    },
    {
     "u": "memes",
-    "er": 283,
-    "cap": "Looksmarxxing",
-    "t": "2026-12-02T00:59:51.270754Z",
+    "er": 317,
+    "cap": "\ud83d\udc38 Bliss",
+    "t": "2026-12-07T16:01:51.740135Z",
     "type": "IMAGE",
-    "rel": 1.245
+    "rel": 1.495
    },
    {
     "u": "memes",
-    "er": 749,
-    "cap": "Good imagination",
-    "t": "2026-12-01T12:27:19.179077Z",
+    "er": 728,
+    "cap": "Who are these *philistines*?",
+    "t": "2026-12-08T15:04:06.972945Z",
     "type": "IMAGE",
-    "rel": 1.242
+    "rel": 1.412
    },
    {
     "u": "memes",
-    "er": 271,
-    "cap": "I'm LGBTQ",
-    "t": "2026-12-04T00:18:53.631934Z",
-    "type": "IMAGE",
-    "rel": 1.193
-   },
-   {
-    "u": "memes",
-    "er": 705,
+    "er": 706,
     "cap": "Advent calendar",
     "t": "2026-12-02T12:25:59.659168Z",
     "type": "IMAGE",
-    "rel": 1.169
+    "rel": 1.369
    },
    {
     "u": "memes",
-    "er": 263,
-    "cap": "No thank you for your service",
-    "t": "2026-12-01T14:03:08.058208Z",
+    "er": 289,
+    "cap": "I'm LGBTQ",
+    "t": "2026-12-04T00:18:53.631934Z",
     "type": "IMAGE",
-    "rel": 1.157
+    "rel": 1.363
    },
    {
     "u": "memes",
-    "er": 696,
+    "er": 702,
     "cap": "Voices in the trees!",
     "t": "2026-12-02T13:52:35.313897Z",
     "type": "IMAGE",
-    "rel": 1.154
+    "rel": 1.361
    },
    {
     "u": "memes",
-    "er": 680,
-    "cap": "It's uncanny",
-    "t": "2026-11-30T15:12:12.998043Z",
+    "er": 285,
+    "cap": "Looksmarxxing",
+    "t": "2026-12-02T00:59:51.270754Z",
     "type": "IMAGE",
-    "rel": 1.128
+    "rel": 1.344
    },
    {
     "u": "memes",
-    "er": 643,
+    "er": 683,
+    "cap": "Parents getting twitchy...",
+    "t": "2026-12-06T16:50:51.891853Z",
+    "type": "IMAGE",
+    "rel": 1.324
+   },
+   {
+    "u": "memes",
+    "er": 656,
     "cap": "Uh oh",
     "t": "2026-12-04T13:59:32.537791Z",
     "type": "IMAGE",
-    "rel": 1.066
+    "rel": 1.272
    },
    {
     "u": "memes",
-    "er": 628,
-    "cap": "How much do you get into the holiday spirit each year?",
-    "t": "2026-12-01T14:56:03.572676Z",
+    "er": 266,
+    "cap": "New Years is coming!",
+    "t": "2026-12-08T12:15:36.661677Z",
     "type": "IMAGE",
-    "rel": 1.041
+    "rel": 1.254
    },
    {
     "u": "memes",
-    "er": 221,
-    "cap": "wants",
-    "t": "2026-12-01T23:25:28.283090Z",
-    "type": "IMAGE",
-    "rel": 0.972
-   },
-   {
-    "u": "memes",
-    "er": 573,
+    "er": 575,
     "cap": "Yearly reminder",
     "t": "2026-12-02T20:44:46.601917Z",
     "type": "IMAGE",
-    "rel": 0.95
+    "rel": 1.115
    },
    {
     "u": "memes",
-    "er": 557,
-    "cap": "Did his homework",
-    "t": "2026-11-29T14:58:48.666753Z",
+    "er": 558,
+    "cap": "Late Stage Lemonade",
+    "t": "2026-12-04T17:38:56.310265Z",
+    "type": "IMAGE",
+    "rel": 1.082
+   },
+   {
+    "u": "memes",
+    "er": 227,
+    "cap": "Diego Armando Maradona v2",
+    "t": "2026-12-07T16:03:23.184175Z",
+    "type": "IMAGE",
+    "rel": 1.07
+   },
+   {
+    "u": "memes",
+    "er": 223,
+    "cap": "wants",
+    "t": "2026-12-01T23:25:28.283090Z",
+    "type": "IMAGE",
+    "rel": 1.051
+   },
+   {
+    "u": "memes",
+    "er": 532,
+    "cap": "Be nice",
+    "t": "2026-12-04T12:45:52.027887Z",
+    "type": "IMAGE",
+    "rel": 1.031
+   },
+   {
+    "u": "memes",
+    "er": 214,
+    "cap": "The Communist Partea strikes again",
+    "t": "2026-12-06T01:24:35.997991Z",
+    "type": "IMAGE",
+    "rel": 1.009
+   },
+   {
+    "u": "memes",
+    "er": 196,
+    "cap": "i will not",
+    "t": "2026-12-04T03:44:28.867553Z",
     "type": "IMAGE",
     "rel": 0.924
    },
    {
     "u": "memes",
-    "er": 547,
-    "cap": "Late Stage Lemonade",
-    "t": "2026-12-04T17:38:56.310265Z",
+    "er": 473,
+    "cap": "Just 80's things",
+    "t": "2026-12-02T18:33:48.814932Z",
     "type": "IMAGE",
-    "rel": 0.907
-   },
-   {
-    "u": "memes",
-    "er": 540,
-    "cap": "53 years together",
-    "t": "2026-12-01T20:04:53.094751Z",
-    "type": "IMAGE",
-    "rel": 0.896
+    "rel": 0.917
    }
   ],
   "worst": [
    {
     "u": "memes",
-    "er": 1,
+    "er": 0,
     "cap": "The Most Important Decision You Can Make [DO NOT ACCEPT]",
     "t": "2026-12-02T04:02:42.002297Z",
     "type": "IMAGE",
-    "rel": 0.004
+    "rel": 0.0
+   },
+   {
+    "u": "memes",
+    "er": 12,
+    "cap": "thanks lenin!",
+    "t": "2026-12-08T19:33:14.158988Z",
+    "type": "IMAGE",
+    "rel": 0.057
    },
    {
     "u": "memes",
@@ -5080,119 +5088,111 @@
     "cap": "This was made by a seething entomologist",
     "t": "2026-12-04T08:33:01.847569Z",
     "type": "IMAGE",
-    "rel": 0.066
+    "rel": 0.071
    },
    {
     "u": "memes",
-    "er": 33,
+    "er": 25,
+    "cap": "Chairman Meow - The Simpsons S27E15 08:36",
+    "t": "2026-12-07T00:54:41.312200Z",
+    "type": "IMAGE",
+    "rel": 0.118
+   },
+   {
+    "u": "memes",
+    "er": 62,
+    "cap": "Priorities.",
+    "t": "2026-12-07T11:41:11.561261Z",
+    "type": "IMAGE",
+    "rel": 0.12
+   },
+   {
+    "u": "memes",
+    "er": 35,
+    "cap": "CONSEQUENCES!",
+    "t": "2026-12-08T19:53:18.803932Z",
+    "type": "IMAGE",
+    "rel": 0.165
+   },
+   {
+    "u": "memes",
+    "er": 36,
     "cap": "Other realities",
     "t": "2026-12-05T18:08:34.852281Z",
     "type": "IMAGE",
-    "rel": 0.145
+    "rel": 0.17
    },
    {
     "u": "memes",
-    "er": 48,
-    "cap": "Plant core",
-    "t": "2026-11-30T07:15:33.282356Z",
+    "er": 92,
+    "cap": "I'd like to know",
+    "t": "2026-12-08T19:45:34.200263Z",
     "type": "IMAGE",
-    "rel": 0.211
+    "rel": 0.178
    },
    {
     "u": "memes",
-    "er": 48,
-    "cap": "What are you an Ultra?",
-    "t": "2026-12-05T22:35:45.863591Z",
-    "type": "IMAGE",
-    "rel": 0.211
-   },
-   {
-    "u": "memes",
-    "er": 49,
+    "er": 50,
     "cap": "'tis true",
     "t": "2026-12-03T18:16:18.809516Z",
     "type": "IMAGE",
-    "rel": 0.216
+    "rel": 0.236
    },
    {
     "u": "memes",
-    "er": 51,
+    "er": 50,
+    "cap": "What are you an Ultra?",
+    "t": "2026-12-05T22:35:45.863591Z",
+    "type": "IMAGE",
+    "rel": 0.236
+   },
+   {
+    "u": "memes",
+    "er": 53,
     "cap": "Y2K Reset Our Brains",
     "t": "2026-12-04T12:40:57.232571Z",
     "type": "IMAGE",
-    "rel": 0.224
+    "rel": 0.25
    },
    {
     "u": "memes",
-    "er": 61,
-    "cap": "We can have a lemon party",
-    "t": "2026-12-01T14:55:25.323072Z",
+    "er": 67,
+    "cap": "But...but...liberalism is superior! \ud83d\ude21",
+    "t": "2026-12-08T06:58:31.653984Z",
     "type": "IMAGE",
-    "rel": 0.268
+    "rel": 0.316
    },
    {
     "u": "memes",
-    "er": 197,
-    "cap": "It's cheaper, too",
-    "t": "2026-11-30T21:25:56.250465Z",
+    "er": 172,
+    "cap": "Thank you to @RustyNova@lemmy.world for unslopping my accidental slop! This is a thank you post and I'll delete the original.",
+    "t": "2026-12-06T16:44:40.930154Z",
     "type": "IMAGE",
-    "rel": 0.327
+    "rel": 0.333
    },
    {
     "u": "memes",
-    "er": 77,
-    "cap": "map of the day",
-    "t": "2026-12-01T14:17:05.541963Z",
+    "er": 72,
+    "cap": "Nestl\u00e9",
+    "t": "2026-12-08T19:14:42.193440Z",
     "type": "IMAGE",
     "rel": 0.339
    },
    {
     "u": "memes",
-    "er": 215,
-    "cap": "a humble start",
-    "t": "2026-11-30T14:38:41.000068Z",
+    "er": 194,
+    "cap": "No, twelve years is not exaggerated",
+    "t": "2026-12-08T15:33:11.221482Z",
     "type": "IMAGE",
-    "rel": 0.357
-   },
-   {
-    "u": "memes",
-    "er": 85,
-    "cap": "Things are getting GRUesome, *Homo sapiens*!",
-    "t": "2026-12-01T06:07:39.187519Z",
-    "type": "IMAGE",
-    "rel": 0.374
-   },
-   {
-    "u": "memes",
-    "er": 86,
-    "cap": "spotify twins",
-    "t": "2026-12-05T10:34:37.359459Z",
-    "type": "IMAGE",
-    "rel": 0.378
-   },
-   {
-    "u": "memes",
-    "er": 86,
-    "cap": "Hide the Ham & Cheese!",
-    "t": "2026-12-05T04:55:20Z",
-    "type": "IMAGE",
-    "rel": 0.378
-   },
-   {
-    "u": "memes",
-    "er": 242,
-    "cap": "The trolley experience",
-    "t": "2026-12-03T15:40:56.071045Z",
-    "type": "IMAGE",
-    "rel": 0.401
+    "rel": 0.376
    }
   ],
   "by_len": {
-   "short caption": 1.13,
-   "very short caption": 0.96
+   "short caption": 1.12,
+   "very short caption": 0.98
   },
   "by_start": {
-   "other opening": 0.97
+   "other opening": 0.96
   }
  },
  "news_used": [

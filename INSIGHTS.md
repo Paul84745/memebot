@@ -25,8 +25,8 @@ Score = engagement per 1,000 people reached: a new follower counts 20x a like, a
 - wyr: score 50.7, reach 122, follows 0 (16 stories)
 - caption_this: score 30.7, reach 129, follows 0 (7 stories)
 
-## Trending music styles right now (22 headlines, 2026-12-07)
-- amapiano, drill, afrobeats, lofi, hyperpop, synthwave, phonk, funk (sped up), piano (slowed reverb)
+## Trending music styles right now (20 headlines, 2026-12-11)
+- hyperpop (sped up), jersey club (sped up), afrobeats, drill, synthwave, lofi, phonk, funk (sped up), piano (slowed reverb)
 - results by sound style:
   - piano: avg 76.7 (7 posts)
   - uk garage: avg 69.9 (1 posts)
@@ -41,9 +41,9 @@ Score = engagement per 1,000 people reached: a new follower counts 20x a like, a
   - electronic: avg 24.6 (1 posts)
   - funk: avg 21.8 (4 posts)
 
-## Learned from this week's top meme posts (public meme communities) (59 posts from 2 pages)
-- Opening style: other opening x0.96
-- Caption length: short caption x1.12, very short caption x0.98
+## Learned from this week's top meme posts (public meme communities) (62 posts from 2 pages)
+- Opening style: other opening x1.01
+- Caption length: short caption x1.07, very short caption x1.01
 
 ## Best posting times (UTC)
 - 20:00-22:00 (score x1.70)

@@ -1,47 +1,48 @@
 {
  "schedule": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "slots": [
    {
-    "t": "2026-12-12T07:17:00+00:00",
-    "status": "skipped",
-    "attempts": 4
-   },
-   {
-    "t": "2026-12-12T09:27:00+00:00",
-    "status": "skipped",
-    "attempts": 4
-   },
-   {
-    "t": "2026-12-12T10:07:00+00:00",
-    "status": "skipped",
-    "attempts": 4
-   },
-   {
-    "t": "2026-12-12T12:27:00+00:00",
-    "status": "skipped",
-    "attempts": 4,
-    "kind": "story"
-   },
-   {
-    "t": "2026-12-12T15:34:00+00:00",
+    "t": "2026-12-13T08:59:00+00:00",
     "status": "pending",
     "attempts": 0
    },
    {
-    "t": "2026-12-12T19:50:00+00:00",
+    "t": "2026-12-13T12:02:00+00:00",
     "status": "pending",
     "attempts": 0,
     "kind": "story"
    },
    {
-    "t": "2026-12-12T21:12:00+00:00",
+    "t": "2026-12-13T12:58:00+00:00",
     "status": "pending",
     "attempts": 0
+   },
+   {
+    "t": "2026-12-13T13:59:00+00:00",
+    "status": "pending",
+    "attempts": 0
+   },
+   {
+    "t": "2026-12-13T16:35:00+00:00",
+    "status": "pending",
+    "attempts": 0
+   },
+   {
+    "t": "2026-12-13T18:42:00+00:00",
+    "status": "pending",
+    "attempts": 0,
+    "kind": "story"
+   },
+   {
+    "t": "2026-12-13T20:10:00+00:00",
+    "status": "pending",
+    "attempts": 0,
+    "kind": "dump"
    }
   ],
-  "dump_checked": "2026-12-12",
-  "stories_date": "2026-12-12"
+  "dump_checked": "2026-12-13",
+  "stories_date": "2026-12-13"
  },
  "history": [
   {

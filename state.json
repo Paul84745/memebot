@@ -1,48 +1,47 @@
 {
  "schedule": {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "slots": [
    {
-    "t": "2026-12-13T08:59:00+00:00",
-    "status": "skipped",
+    "t": "2026-12-14T09:24:00+00:00",
+    "status": "pending",
     "attempts": 0
    },
    {
-    "t": "2026-12-13T12:02:00+00:00",
-    "status": "skipped",
-    "attempts": 4,
-    "kind": "story"
-   },
-   {
-    "t": "2026-12-13T12:58:00+00:00",
-    "status": "skipped",
-    "attempts": 4
-   },
-   {
-    "t": "2026-12-13T13:59:00+00:00",
-    "status": "skipped",
-    "attempts": 4
-   },
-   {
-    "t": "2026-12-13T16:35:00+00:00",
-    "status": "skipped",
-    "attempts": 4
-   },
-   {
-    "t": "2026-12-13T18:42:00+00:00",
-    "status": "skipped",
-    "attempts": 4,
-    "kind": "story"
-   },
-   {
-    "t": "2026-12-13T20:10:00+00:00",
+    "t": "2026-12-14T11:16:00+00:00",
     "status": "pending",
-    "attempts": 2,
-    "kind": "dump"
+    "attempts": 0
+   },
+   {
+    "t": "2026-12-14T12:11:00+00:00",
+    "status": "pending",
+    "attempts": 0,
+    "kind": "story"
+   },
+   {
+    "t": "2026-12-14T13:12:00+00:00",
+    "status": "pending",
+    "attempts": 0
+   },
+   {
+    "t": "2026-12-14T18:09:00+00:00",
+    "status": "pending",
+    "attempts": 0
+   },
+   {
+    "t": "2026-12-14T19:04:00+00:00",
+    "status": "pending",
+    "attempts": 0,
+    "kind": "story"
+   },
+   {
+    "t": "2026-12-14T20:09:00+00:00",
+    "status": "pending",
+    "attempts": 0
    }
   ],
-  "dump_checked": "2026-12-13",
-  "stories_date": "2026-12-13"
+  "dump_checked": "2026-12-14",
+  "stories_date": "2026-12-14"
  },
  "history": [
   {
@@ -5245,7 +5244,7 @@
   "EPFO WhatsApp service goes viral with 1 crore users in 14 days: How to check PF balance, download passbook"
  ],
  "trends": {
-  "fetched_at": "2026-12-11T01:35:35.725286+00:00",
+  "fetched_at": "2026-12-14T04:52:38.159562+00:00",
   "styles": [
    {
     "query": "hyperpop",
@@ -5254,16 +5253,15 @@
      "upbeat",
      "bouncy"
     ],
-    "fx": "sped_up"
+    "fx": "none"
    },
    {
-    "query": "jersey club",
+    "query": "drill",
     "moods": [
-     "bouncy",
-     "upbeat",
-     "hype"
+     "hype",
+     "dramatic"
     ],
-    "fx": "sped_up"
+    "fx": "none"
    },
    {
     "query": "afrobeats",
@@ -5275,11 +5273,11 @@
     "fx": "none"
    },
    {
-    "query": "drill",
+    "query": "lofi",
     "moods": [
-     "hype",
-     "dramatic",
-     "awkward"
+     "chill",
+     "sad",
+     "wholesome"
     ],
     "fx": "none"
    },
@@ -5287,15 +5285,14 @@
     "query": "synthwave",
     "moods": [
      "dramatic",
-     "chill"
+     "upbeat"
     ],
     "fx": "none"
    },
    {
-    "query": "lofi",
+    "query": "bhojpuri",
     "moods": [
-     "chill",
-     "sad",
+     "upbeat",
      "wholesome"
     ],
     "fx": "none"
@@ -5327,7 +5324,7 @@
     "fx": "slowed_reverb"
    }
   ],
-  "source": "20 headlines"
+  "source": "18 headlines"
  },
  "follow_track": {
   "t": "2026-11-18T20:57:59.841713+00:00",

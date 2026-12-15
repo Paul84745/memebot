@@ -1,47 +1,41 @@
 {
  "schedule": {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "slots": [
    {
-    "t": "2026-12-14T09:24:00+00:00",
+    "t": "2026-12-15T09:08:00+00:00",
     "status": "skipped",
     "attempts": 0
    },
    {
-    "t": "2026-12-14T11:16:00+00:00",
-    "status": "skipped",
+    "t": "2026-12-15T15:01:00+00:00",
+    "status": "pending",
+    "attempts": 1
+   },
+   {
+    "t": "2026-12-15T16:04:00+00:00",
+    "status": "pending",
     "attempts": 0
    },
    {
-    "t": "2026-12-14T12:11:00+00:00",
-    "status": "skipped",
+    "t": "2026-12-15T20:01:00+00:00",
+    "status": "pending",
     "attempts": 0,
     "kind": "story"
    },
    {
-    "t": "2026-12-14T13:12:00+00:00",
-    "status": "skipped",
-    "attempts": 0
-   },
-   {
-    "t": "2026-12-14T18:09:00+00:00",
-    "status": "skipped",
-    "attempts": 0
-   },
-   {
-    "t": "2026-12-14T19:04:00+00:00",
+    "t": "2026-12-15T21:16:00+00:00",
     "status": "pending",
-    "attempts": 1,
-    "kind": "story"
+    "attempts": 0
    },
    {
-    "t": "2026-12-14T20:09:00+00:00",
+    "t": "2026-12-15T22:30:00+00:00",
     "status": "pending",
     "attempts": 0
    }
   ],
-  "dump_checked": "2026-12-14",
-  "stories_date": "2026-12-14"
+  "dump_checked": "2026-12-15",
+  "stories_date": "2026-12-15"
  },
  "history": [
   {
@@ -4857,85 +4851,85 @@
  ],
  "imported_done": true,
  "peers": {
-  "fetched_at": "2026-12-13T13:59:45.371771+00:00",
+  "fetched_at": "2026-12-15T15:51:39.988145+00:00",
   "ok": [
    "memes@lemmy.world",
    "me_irl@lemmy.world",
    "memes@lemmy.ml"
   ],
-  "n": 81,
+  "n": 92,
   "best": [
    {
-    "u": "me_irl",
-    "er": 1124,
-    "cap": "me_irl",
-    "t": "2026-12-07T01:16:36.845799Z",
+    "u": "memes",
+    "er": 561,
+    "cap": "Mass shooters are almost always White Men",
+    "t": "2026-12-12T23:37:57.558743Z",
     "type": "IMAGE",
-    "rel": 3.515
+    "rel": 3.332
    },
    {
     "u": "memes",
-    "er": 530,
+    "er": 546,
     "cap": "Curious \ud83e\udd14",
     "t": "2026-12-10T11:44:25.178547Z",
     "type": "IMAGE",
-    "rel": 2.914
+    "rel": 3.243
    },
    {
     "u": "memes",
-    "er": 1583,
+    "er": 494,
+    "cap": "Make America Great Again",
+    "t": "2026-12-14T01:33:38.651657Z",
+    "type": "IMAGE",
+    "rel": 2.935
+   },
+   {
+    "u": "memes",
+    "er": 481,
+    "cap": "pls touch grass",
+    "t": "2026-12-14T13:51:08.599127Z",
+    "type": "IMAGE",
+    "rel": 2.857
+   },
+   {
+    "u": "memes",
+    "er": 1615,
     "cap": "When you have rich parents",
     "t": "2026-12-11T00:03:35.527430Z",
     "type": "IMAGE",
-    "rel": 2.631
+    "rel": 2.851
    },
    {
     "u": "memes",
-    "er": 1582,
-    "cap": "Who are these *philistines*?",
-    "t": "2026-12-08T15:04:06.972945Z",
-    "type": "IMAGE",
-    "rel": 2.63
-   },
-   {
-    "u": "memes",
-    "er": 1578,
+    "er": 1591,
     "cap": "I\u2019m tired boss\u2026",
     "t": "2026-12-10T02:16:57.120037Z",
     "type": "IMAGE",
-    "rel": 2.623
+    "rel": 2.809
    },
    {
     "u": "memes",
-    "er": 463,
+    "er": 464,
     "cap": "\u262d\ud83c\udff3\ufe0f\u200d\u26a7\ufe0f\ud83c\udff3\ufe0f\u200d\ud83c\udf08",
     "t": "2026-12-09T12:44:12.075110Z",
     "type": "IMAGE",
-    "rel": 2.546
+    "rel": 2.756
    },
    {
     "u": "memes",
-    "er": 1515,
+    "er": 1522,
     "cap": "Lifted of course with those LED under carriage lights",
     "t": "2026-12-09T00:53:46.909199Z",
     "type": "IMAGE",
-    "rel": 2.518
+    "rel": 2.687
    },
    {
     "u": "memes",
-    "er": 1425,
+    "er": 1462,
     "cap": "If you speed, the danger doesn't last as long.",
     "t": "2026-12-11T13:55:15.620575Z",
     "type": "IMAGE",
-    "rel": 2.369
-   },
-   {
-    "u": "memes",
-    "er": 1357,
-    "cap": "Sure grandma, let's get you to bed.",
-    "t": "2026-12-07T14:04:37.755256Z",
-    "type": "IMAGE",
-    "rel": 2.256
+    "rel": 2.581
    },
    {
     "u": "memes",
@@ -4943,127 +4937,127 @@
     "cap": "Different time back then",
     "t": "2026-12-09T13:37:52.060910Z",
     "type": "IMAGE",
-    "rel": 2.229
+    "rel": 2.368
    },
    {
     "u": "memes",
-    "er": 1232,
+    "er": 1250,
     "cap": "Guess I am old",
     "t": "2026-12-11T15:17:34.652055Z",
     "type": "IMAGE",
-    "rel": 2.048
+    "rel": 2.207
    },
    {
     "u": "memes",
-    "er": 372,
-    "cap": "Do you know what they call fascists in the USA?",
-    "t": "2026-12-07T15:58:57.083017Z",
-    "type": "IMAGE",
-    "rel": 2.045
-   },
-   {
-    "u": "memes",
-    "er": 342,
+    "er": 352,
     "cap": "meme",
     "t": "2026-12-12T08:15:47.787141Z",
     "type": "IMAGE",
-    "rel": 1.88
+    "rel": 2.091
    },
    {
     "u": "memes",
-    "er": 336,
-    "cap": "\ud83d\udc38 Bliss",
-    "t": "2026-12-07T16:01:51.740135Z",
+    "er": 1105,
+    "cap": "It's that time of year again!",
+    "t": "2026-12-14T04:09:57.500895Z",
     "type": "IMAGE",
-    "rel": 1.847
+    "rel": 1.951
    },
    {
     "u": "memes",
-    "er": 316,
+    "er": 1086,
+    "cap": "Seriously? Where does it all come from???",
+    "t": "2026-12-13T22:46:03.740072Z",
+    "type": "IMAGE",
+    "rel": 1.917
+   },
+   {
+    "u": "memes",
+    "er": 319,
     "cap": "Red Light Therapy",
     "t": "2026-12-09T20:11:18.603369Z",
     "type": "IMAGE",
-    "rel": 1.737
+    "rel": 1.895
    },
    {
-    "u": "memes",
-    "er": 311,
-    "cap": "New Years is coming!",
-    "t": "2026-12-08T12:15:36.661677Z",
+    "u": "me_irl",
+    "er": 455,
+    "cap": "me_irl",
+    "t": "2026-12-11T14:07:46.268277Z",
     "type": "IMAGE",
-    "rel": 1.71
-   },
-   {
-    "u": "memes",
-    "er": 273,
-    "cap": "Mass shooters are almost always White Men",
-    "t": "2026-12-12T23:37:57.558743Z",
-    "type": "IMAGE",
-    "rel": 1.501
-   },
-   {
-    "u": "memes",
-    "er": 871,
-    "cap": "Late again",
-    "t": "2026-12-12T03:00:37.066792Z",
-    "type": "IMAGE",
-    "rel": 1.448
+    "rel": 1.848
    },
    {
     "u": "me_irl",
     "er": 441,
     "cap": "me_irl",
-    "t": "2026-12-11T14:07:46.268277Z",
-    "type": "IMAGE",
-    "rel": 1.379
-   },
-   {
-    "u": "me_irl",
-    "er": 439,
-    "cap": "me_irl",
     "t": "2026-12-11T20:27:24.444125Z",
     "type": "IMAGE",
-    "rel": 1.373
+    "rel": 1.791
    },
    {
     "u": "memes",
-    "er": 791,
+    "er": 299,
+    "cap": "columbus",
+    "t": "2026-12-13T09:52:16.006967Z",
+    "type": "IMAGE",
+    "rel": 1.776
+   },
+   {
+    "u": "memes",
+    "er": 1002,
+    "cap": "Late again",
+    "t": "2026-12-12T03:00:37.066792Z",
+    "type": "IMAGE",
+    "rel": 1.769
+   },
+   {
+    "u": "memes",
+    "er": 799,
     "cap": "Oh she got you",
     "t": "2026-12-10T12:45:42.390754Z",
     "type": "IMAGE",
-    "rel": 1.315
+    "rel": 1.411
    },
    {
     "u": "memes",
-    "er": 235,
-    "cap": "Diego Armando Maradona v2",
-    "t": "2026-12-07T16:03:23.184175Z",
-    "type": "IMAGE",
-    "rel": 1.292
-   },
-   {
-    "u": "memes",
-    "er": 234,
+    "er": 236,
     "cap": "CONSEQUENCES!",
     "t": "2026-12-08T19:53:18.803932Z",
     "type": "IMAGE",
-    "rel": 1.287
+    "rel": 1.402
    },
    {
-    "u": "memes",
-    "er": 219,
-    "cap": "albanian culture",
-    "t": "2026-12-08T12:28:53.261235Z",
+    "u": "me_irl",
+    "er": 324,
+    "cap": "Me_irl",
+    "t": "2026-12-14T05:45:13.066362Z",
     "type": "IMAGE",
-    "rel": 1.204
+    "rel": 1.316
    },
    {
     "u": "memes",
-    "er": 218,
+    "er": 221,
     "cap": "Nestl\u00e9",
     "t": "2026-12-08T19:14:42.193440Z",
     "type": "IMAGE",
-    "rel": 1.199
+    "rel": 1.313
+   },
+   {
+    "u": "memes",
+    "er": 221,
+    "cap": "So, on this cat-scale, how do you feel today?",
+    "t": "2026-12-13T23:40:59.898093Z",
+    "type": "IMAGE",
+    "rel": 1.313
+   },
+   {
+    "u": "me_irl",
+    "er": 322,
+    "cap": "Me_irl",
+    "t": "2026-12-12T05:25:08.524169Z",
+    "type": "IMAGE",
+    "rel": 1.308
    }
   ],
   "worst": [
@@ -5077,19 +5071,35 @@
    },
    {
     "u": "memes",
-    "er": 8,
-    "cap": "And I suggest you let that one marinate",
-    "t": "2026-12-13T07:27:15.482143Z",
+    "er": 9,
+    "cap": "\u266a But do I really feel the way I feel? \u266a",
+    "t": "2026-12-14T21:00:37.460269Z",
     "type": "IMAGE",
-    "rel": 0.044
+    "rel": 0.016
    },
    {
     "u": "memes",
-    "er": 46,
-    "cap": "Pitter Patter",
-    "t": "2026-12-13T07:27:45.277988Z",
+    "er": 15,
+    "cap": "where are we going",
+    "t": "2026-12-14T22:42:35.790669Z",
     "type": "IMAGE",
-    "rel": 0.076
+    "rel": 0.026
+   },
+   {
+    "u": "memes",
+    "er": 8,
+    "cap": "Japan's history explained by Minecraft:",
+    "t": "2026-12-15T15:17:16.290365Z",
+    "type": "IMAGE",
+    "rel": 0.048
+   },
+   {
+    "u": "memes",
+    "er": 11,
+    "cap": "It's a never ending cycle",
+    "t": "2026-12-15T06:10:43.217811Z",
+    "type": "IMAGE",
+    "rel": 0.065
    },
    {
     "u": "memes",
@@ -5097,15 +5107,7 @@
     "cap": "boxers or briefs?",
     "t": "2026-12-10T12:18:38.140902Z",
     "type": "IMAGE",
-    "rel": 0.103
-   },
-   {
-    "u": "memes",
-    "er": 64,
-    "cap": "Priorities.",
-    "t": "2026-12-07T11:41:11.561261Z",
-    "type": "IMAGE",
-    "rel": 0.106
+    "rel": 0.109
    },
    {
     "u": "memes",
@@ -5113,39 +5115,31 @@
     "cap": "I wonder why I made this but yeah. :P",
     "t": "2026-12-11T19:57:37.386446Z",
     "type": "IMAGE",
-    "rel": 0.115
+    "rel": 0.125
    },
    {
     "u": "memes",
-    "er": 26,
-    "cap": "Chairman Meow - The Simpsons S27E15 08:36",
-    "t": "2026-12-07T00:54:41.312200Z",
+    "er": 87,
+    "cap": "Pitter Patter",
+    "t": "2026-12-13T07:27:45.277988Z",
     "type": "IMAGE",
-    "rel": 0.143
+    "rel": 0.154
    },
    {
     "u": "memes",
-    "er": 93,
-    "cap": "These White Men are dangerous",
-    "t": "2026-12-12T23:52:31.932273Z",
+    "er": 91,
+    "cap": "Mutations",
+    "t": "2026-12-15T01:42:15.219975Z",
     "type": "IMAGE",
-    "rel": 0.155
+    "rel": 0.161
    },
    {
     "u": "memes",
     "er": 29,
-    "cap": "D10S",
-    "t": "2026-12-09T00:10:26.252361Z",
+    "cap": "And I suggest you let that one marinate",
+    "t": "2026-12-13T07:27:15.482143Z",
     "type": "IMAGE",
-    "rel": 0.159
-   },
-   {
-    "u": "memes",
-    "er": 96,
-    "cap": "XenoBunny",
-    "t": "2026-12-13T08:36:37.565891Z",
-    "type": "IMAGE",
-    "rel": 0.16
+    "rel": 0.172
    },
    {
     "u": "memes",
@@ -5153,47 +5147,47 @@
     "cap": "Just doing his job",
     "t": "2026-12-11T00:10:02.559344Z",
     "type": "IMAGE",
-    "rel": 0.165
+    "rel": 0.178
    },
    {
     "u": "memes",
-    "er": 108,
-    "cap": "OG DP",
-    "t": "2026-12-13T08:33:24.927580Z",
+    "er": 31,
+    "cap": "D10S",
+    "t": "2026-12-09T00:10:26.252361Z",
     "type": "IMAGE",
-    "rel": 0.18
+    "rel": 0.184
    },
    {
     "u": "memes",
-    "er": 35,
+    "er": 36,
+    "cap": "How teenagers look in real life vs teenagers look in hollywood",
+    "t": "2026-12-14T21:57:03.490830Z",
+    "type": "IMAGE",
+    "rel": 0.214
+   },
+   {
+    "u": "memes",
+    "er": 36,
     "cap": "To all the so-called 'leftists' in this instance who think MLs should build a broad coalition with the MAGA communists",
     "t": "2026-12-10T08:52:41.047494Z",
     "type": "IMAGE",
-    "rel": 0.192
+    "rel": 0.214
    },
    {
     "u": "memes",
-    "er": 183,
-    "cap": "Thank you to @RustyNova@lemmy.world for unslopping my accidental slop! This is a thank you post and I'll delete the original.",
-    "t": "2026-12-06T16:44:40.930154Z",
+    "er": 138,
+    "cap": "Thoughts on this controversy?",
+    "t": "2026-12-15T10:59:37.728138Z",
     "type": "IMAGE",
-    "rel": 0.304
-   },
-   {
-    "u": "memes",
-    "er": 69,
-    "cap": "thanks lenin!",
-    "t": "2026-12-08T19:33:14.158988Z",
-    "type": "IMAGE",
-    "rel": 0.379
+    "rel": 0.244
    }
   ],
   "by_len": {
-   "short caption": 1.09,
-   "very short caption": 1.01
+   "short caption": 0.99,
+   "very short caption": 1.02
   },
   "by_start": {
-   "other opening": 0.98
+   "other opening": 0.99
   }
  },
  "news_used": [

@@ -25,8 +25,8 @@ Score = engagement per 1,000 people reached: a new follower counts 20x a like, a
 - wyr: score 50.7, reach 122, follows 0 (16 stories)
 - caption_this: score 30.7, reach 129, follows 0 (7 stories)
 
-## Trending music styles right now (18 headlines, 2026-12-14)
-- hyperpop, drill, afrobeats, lofi, synthwave, bhojpuri, phonk, funk (sped up), piano (slowed reverb)
+## Trending music styles right now (30 headlines, 2026-12-17)
+- afrobeats, haryanvi, orchestral, ambient (slowed reverb), synthwave, phonk (sped up), funk (sped up), lofi (slowed reverb), piano (slowed reverb)
 - results by sound style:
   - piano: avg 76.7 (7 posts)
   - uk garage: avg 69.9 (1 posts)

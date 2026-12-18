@@ -4,8 +4,8 @@
   "slots": [
    {
     "t": "2026-12-18T09:57:00+00:00",
-    "status": "pending",
-    "attempts": 3
+    "status": "skipped",
+    "attempts": 4
    },
    {
     "t": "2026-12-18T11:00:00+00:00",

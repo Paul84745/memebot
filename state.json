@@ -37,7 +37,7 @@
    {
     "t": "2026-12-21T20:38:00+00:00",
     "status": "pending",
-    "attempts": 0
+    "attempts": 1
    }
   ],
   "dump_checked": "2026-12-21",
@@ -4857,224 +4857,215 @@
  ],
  "imported_done": true,
  "peers": {
-  "fetched_at": "2026-12-19T19:58:05.311672+00:00",
+  "fetched_at": "2026-12-21T20:39:15.394160+00:00",
   "ok": [
    "memes@lemmy.world",
-   "memes@lemmy.ml",
-   "funny@lemmy.world"
+   "memes@lemmy.ml"
   ],
-  "n": 105,
+  "n": 92,
   "best": [
    {
-    "u": "funny",
-    "er": 1243,
-    "cap": "Grampy",
-    "t": "2026-12-13T16:36:30.273555Z",
-    "type": "IMAGE",
-    "rel": 5.008
-   },
-   {
     "u": "memes",
-    "er": 884,
-    "cap": "\ud83c\udde8\ud83c\uddfa I dunno...",
-    "t": "2026-12-16T11:36:23.051810Z",
-    "type": "IMAGE",
-    "rel": 4.486
-   },
-   {
-    "u": "memes",
-    "er": 810,
-    "cap": "Where does all that surplus value go? \ud83e\udd14",
-    "t": "2026-12-18T11:37:02.783191Z",
-    "type": "IMAGE",
-    "rel": 4.111
-   },
-   {
-    "u": "memes",
-    "er": 685,
-    "cap": "graveyard \ud83d\ude42\u200d\u2195\ufe0f",
-    "t": "2026-12-16T10:05:08.199449Z",
-    "type": "IMAGE",
-    "rel": 3.476
-   },
-   {
-    "u": "memes",
-    "er": 1686,
-    "cap": "Life is fun :)",
-    "t": "2026-12-18T16:57:29.566574Z",
-    "type": "IMAGE",
-    "rel": 3.165
-   },
-   {
-    "u": "memes",
-    "er": 1606,
-    "cap": "Can't wait to return to 1989 tech level, due to cyber bullshit..",
-    "t": "2026-12-15T18:19:10.528112Z",
-    "type": "IMAGE",
-    "rel": 3.014
-   },
-   {
-    "u": "memes",
-    "er": 593,
-    "cap": "Make America Great Again",
-    "t": "2026-12-14T01:33:38.651657Z",
-    "type": "IMAGE",
-    "rel": 3.009
-   },
-   {
-    "u": "memes",
-    "er": 1577,
-    "cap": "American Cops",
-    "t": "2026-12-17T23:35:30.690991Z",
-    "type": "IMAGE",
-    "rel": 2.96
-   },
-   {
-    "u": "memes",
-    "er": 576,
-    "cap": "Mass shooters are almost always White Men",
-    "t": "2026-12-12T23:37:57.558743Z",
-    "type": "IMAGE",
-    "rel": 2.923
-   },
-   {
-    "u": "memes",
-    "er": 556,
-    "cap": "pls touch grass",
-    "t": "2026-12-14T13:51:08.599127Z",
-    "type": "IMAGE",
-    "rel": 2.822
-   },
-   {
-    "u": "memes",
-    "er": 489,
+    "er": 1051,
     "cap": "Marx was right",
     "t": "2026-12-19T13:44:04.905235Z",
     "type": "IMAGE",
-    "rel": 2.482
+    "rel": 4.987
    },
    {
     "u": "memes",
-    "er": 1268,
+    "er": 991,
+    "cap": "Where does all that surplus value go? \ud83e\udd14",
+    "t": "2026-12-18T11:37:02.783191Z",
+    "type": "IMAGE",
+    "rel": 4.703
+   },
+   {
+    "u": "memes",
+    "er": 899,
+    "cap": "\ud83c\udde8\ud83c\uddfa I dunno...",
+    "t": "2026-12-16T11:36:23.051810Z",
+    "type": "IMAGE",
+    "rel": 4.266
+   },
+   {
+    "u": "memes",
+    "er": 1807,
+    "cap": "Life is fun :)",
+    "t": "2026-12-18T16:57:29.566574Z",
+    "type": "IMAGE",
+    "rel": 3.455
+   },
+   {
+    "u": "memes",
+    "er": 1746,
+    "cap": "American Cops",
+    "t": "2026-12-17T23:35:30.690991Z",
+    "type": "IMAGE",
+    "rel": 3.339
+   },
+   {
+    "u": "memes",
+    "er": 696,
+    "cap": "graveyard \ud83d\ude42\u200d\u2195\ufe0f",
+    "t": "2026-12-16T10:05:08.199449Z",
+    "type": "IMAGE",
+    "rel": 3.303
+   },
+   {
+    "u": "memes",
+    "er": 1622,
+    "cap": "Can't wait to return to 1989 tech level, due to cyber bullshit..",
+    "t": "2026-12-15T18:19:10.528112Z",
+    "type": "IMAGE",
+    "rel": 3.102
+   },
+   {
+    "u": "memes",
+    "er": 1284,
     "cap": "The word has no meaning",
     "t": "2026-12-17T18:39:58.386659Z",
     "type": "IMAGE",
-    "rel": 2.38
+    "rel": 2.455
    },
    {
     "u": "memes",
-    "er": 1141,
-    "cap": "It's that time of year again!",
-    "t": "2026-12-14T04:09:57.500895Z",
+    "er": 1201,
+    "cap": "Been a wild ride in recent times.",
+    "t": "2026-12-20T16:44:58.605618Z",
     "type": "IMAGE",
-    "rel": 2.142
+    "rel": 2.297
    },
    {
     "u": "memes",
-    "er": 1102,
-    "cap": "Seriously? Where does it all come from???",
-    "t": "2026-12-13T22:46:03.740072Z",
+    "er": 423,
+    "cap": "\"Richest\" country in the world",
+    "t": "2026-12-20T23:28:39.743162Z",
     "type": "IMAGE",
-    "rel": 2.068
-   },
-   {
-    "u": "funny",
-    "er": 502,
-    "cap": "Heresy Bars",
-    "t": "2026-12-15T17:24:37.470031Z",
-    "type": "IMAGE",
-    "rel": 2.023
+    "rel": 2.007
    },
    {
     "u": "memes",
-    "er": 972,
+    "er": 1018,
     "cap": "Anyone got any others?",
     "t": "2026-12-18T15:23:56.897444Z",
     "type": "IMAGE",
-    "rel": 1.824
+    "rel": 1.947
    },
    {
     "u": "memes",
-    "er": 941,
+    "er": 955,
     "cap": "We all have dreams",
     "t": "2026-12-17T13:59:05.827918Z",
     "type": "IMAGE",
-    "rel": 1.766
+    "rel": 1.826
    },
    {
     "u": "memes",
-    "er": 879,
+    "er": 369,
+    "cap": "Merry..uh... christmas",
+    "t": "2026-12-20T17:50:48.216548Z",
+    "type": "IMAGE",
+    "rel": 1.751
+   },
+   {
+    "u": "memes",
+    "er": 886,
     "cap": "See into the future",
     "t": "2026-12-17T19:23:36.107030Z",
     "type": "IMAGE",
-    "rel": 1.65
+    "rel": 1.694
    },
    {
     "u": "memes",
-    "er": 303,
-    "cap": "columbus",
-    "t": "2026-12-13T09:52:16.006967Z",
-    "type": "IMAGE",
-    "rel": 1.538
-   },
-   {
-    "u": "memes",
-    "er": 780,
-    "cap": "Pay us $$$ and we\u2019ll protect your identity for you",
-    "t": "2026-12-16T14:24:10.910697Z",
-    "type": "IMAGE",
-    "rel": 1.464
-   },
-   {
-    "u": "memes",
-    "er": 769,
-    "cap": "Season 1 vs Season 2",
-    "t": "2026-12-17T02:51:20.946351Z",
-    "type": "IMAGE",
-    "rel": 1.443
-   },
-   {
-    "u": "memes",
-    "er": 280,
+    "er": 322,
     "cap": "80 years of competition with a system that \u201cdoesn\u2019t work\u201d",
     "t": "2026-12-17T18:24:48.827516Z",
     "type": "IMAGE",
-    "rel": 1.421
+    "rel": 1.528
    },
    {
     "u": "memes",
-    "er": 713,
+    "er": 791,
+    "cap": "Red dye #40",
+    "t": "2026-12-20T18:35:45.133932Z",
+    "type": "IMAGE",
+    "rel": 1.513
+   },
+   {
+    "u": "memes",
+    "er": 787,
+    "cap": "Pay us $$$ and we\u2019ll protect your identity for you",
+    "t": "2026-12-16T14:24:10.910697Z",
+    "type": "IMAGE",
+    "rel": 1.505
+   },
+   {
+    "u": "memes",
+    "er": 775,
+    "cap": "Season 1 vs Season 2",
+    "t": "2026-12-17T02:51:20.946351Z",
+    "type": "IMAGE",
+    "rel": 1.482
+   },
+   {
+    "u": "memes",
+    "er": 721,
     "cap": "Team player",
     "t": "2026-12-16T13:39:15.357396Z",
     "type": "IMAGE",
-    "rel": 1.338
-   },
-   {
-    "u": "funny",
-    "er": 329,
-    "cap": "Entrapment",
-    "t": "2026-12-15T15:10:17.931064Z",
-    "type": "IMAGE",
-    "rel": 1.326
+    "rel": 1.379
    },
    {
     "u": "memes",
-    "er": 684,
+    "er": 693,
     "cap": "Yippee Ki-Yay",
     "t": "2026-12-18T02:04:32.684613Z",
     "type": "IMAGE",
-    "rel": 1.284
+    "rel": 1.325
+   },
+   {
+    "u": "memes",
+    "er": 687,
+    "cap": "Personally im a huge fan of cold air",
+    "t": "2026-12-16T15:19:46.410185Z",
+    "type": "IMAGE",
+    "rel": 1.314
+   },
+   {
+    "u": "memes",
+    "er": 654,
+    "cap": "Potatoes \ud83e\udd54",
+    "t": "2026-12-17T20:34:26.972154Z",
+    "type": "IMAGE",
+    "rel": 1.251
+   },
+   {
+    "u": "memes",
+    "er": 258,
+    "cap": "Work parties",
+    "t": "2026-12-19T21:41:37.633415Z",
+    "type": "IMAGE",
+    "rel": 1.224
+   },
+   {
+    "u": "memes",
+    "er": 612,
+    "cap": "Better than nothing",
+    "t": "2026-12-20T16:10:53.602838Z",
+    "type": "IMAGE",
+    "rel": 1.17
+   },
+   {
+    "u": "memes",
+    "er": 240,
+    "cap": "Tis the season of christmas trash",
+    "t": "2026-12-18T16:13:25.093702Z",
+    "type": "IMAGE",
+    "rel": 1.139
    }
   ],
   "worst": [
-   {
-    "u": "funny",
-    "er": 3,
-    "cap": "The Translator | Awkward Puppets",
-    "t": "2026-12-15T09:20:15.700730Z",
-    "type": "IMAGE",
-    "rel": 0.012
-   },
    {
     "u": "memes",
     "er": 11,
@@ -5084,28 +5075,36 @@
     "rel": 0.021
    },
    {
-    "u": "funny",
-    "er": 6,
-    "cap": "Son Drives Dad to the Brink of Insanity Over Thanksgiving Dinner",
-    "t": "2026-12-16T21:26:03.843223Z",
-    "type": "IMAGE",
-    "rel": 0.024
-   },
-   {
     "u": "memes",
     "er": 15,
     "cap": "where are we going",
     "t": "2026-12-14T22:42:35.790669Z",
     "type": "IMAGE",
-    "rel": 0.028
+    "rel": 0.029
    },
    {
-    "u": "funny",
-    "er": 10,
-    "cap": "Conan O'Brien's ad read for Luxe Bidet (from 'Conan O'Brien Needs a Friend')",
-    "t": "2026-12-18T05:00:09.210284Z",
+    "u": "memes",
+    "er": 23,
+    "cap": "Bessent noises intensify",
+    "t": "2026-12-21T02:36:26.819928Z",
     "type": "IMAGE",
-    "rel": 0.04
+    "rel": 0.044
+   },
+   {
+    "u": "memes",
+    "er": 28,
+    "cap": "An older meme format",
+    "t": "2026-12-20T13:23:05.125284Z",
+    "type": "IMAGE",
+    "rel": 0.054
+   },
+   {
+    "u": "memes",
+    "er": 30,
+    "cap": "tammy nooo",
+    "t": "2026-12-21T04:44:48.847737Z",
+    "type": "IMAGE",
+    "rel": 0.057
    },
    {
     "u": "memes",
@@ -5113,63 +5112,47 @@
     "cap": "It's a never ending cycle",
     "t": "2026-12-15T06:10:43.217811Z",
     "type": "IMAGE",
-    "rel": 0.076
+    "rel": 0.071
    },
    {
-    "u": "funny",
-    "er": 27,
-    "cap": "I have been cursed by Chinese memes and I am sharing them with you.",
-    "t": "2026-12-13T04:49:13.876259Z",
+    "u": "memes",
+    "er": 23,
+    "cap": "I don't get why everyone is so mad at Luigi today.",
+    "t": "2026-12-19T06:31:48.631508Z",
     "type": "IMAGE",
     "rel": 0.109
    },
    {
     "u": "memes",
-    "er": 62,
-    "cap": "Childproof Water",
-    "t": "2026-12-18T05:28:33.436723Z",
-    "type": "IMAGE",
-    "rel": 0.116
-   },
-   {
-    "u": "funny",
-    "er": 30,
-    "cap": "\"Of all the things that have come before, nothing has come harder than this\" Avengers: Doomsday - Final Final Trailer (Auralnauts Edition)",
-    "t": "2026-12-18T05:25:45.830256Z",
-    "type": "IMAGE",
-    "rel": 0.121
-   },
-   {
-    "u": "memes",
-    "er": 25,
+    "er": 27,
     "cap": "[OC] Self discipline is too hard",
     "t": "2026-12-18T22:11:13.402351Z",
     "type": "IMAGE",
-    "rel": 0.127
-   },
-   {
-    "u": "funny",
-    "er": 35,
-    "cap": "My exploration of Chinese memes.",
-    "t": "2026-12-17T19:04:27.838190Z",
-    "type": "IMAGE",
-    "rel": 0.141
+    "rel": 0.128
    },
    {
     "u": "memes",
-    "er": 30,
-    "cap": "And I suggest you let that one marinate",
-    "t": "2026-12-13T07:27:15.482143Z",
+    "er": 71,
+    "cap": "Childproof Water",
+    "t": "2026-12-18T05:28:33.436723Z",
     "type": "IMAGE",
-    "rel": 0.152
+    "rel": 0.136
    },
    {
     "u": "memes",
-    "er": 89,
-    "cap": "Pitter Patter",
-    "t": "2026-12-13T07:27:45.277988Z",
+    "er": 75,
+    "cap": "Me too",
+    "t": "2026-12-21T14:37:07.516962Z",
     "type": "IMAGE",
-    "rel": 0.167
+    "rel": 0.143
+   },
+   {
+    "u": "memes",
+    "er": 34,
+    "cap": "A dose of normal, timeless memes.",
+    "t": "2026-12-21T09:51:54.790755Z",
+    "type": "IMAGE",
+    "rel": 0.161
    },
    {
     "u": "memes",
@@ -5177,23 +5160,39 @@
     "cap": "Ready for Rainbow Aslan",
     "t": "2026-12-18T02:39:30.036522Z",
     "type": "IMAGE",
-    "rel": 0.171
+    "rel": 0.174
    },
    {
     "u": "memes",
-    "er": 39,
+    "er": 41,
     "cap": "mumble mumble me too",
     "t": "2026-12-17T19:20:35.493610Z",
     "type": "IMAGE",
-    "rel": 0.198
+    "rel": 0.195
+   },
+   {
+    "u": "memes",
+    "er": 44,
+    "cap": "How teenagers look in real life vs teenagers look in hollywood",
+    "t": "2026-12-14T21:57:03.490830Z",
+    "type": "IMAGE",
+    "rel": 0.209
+   },
+   {
+    "u": "memes",
+    "er": 44,
+    "cap": "Squat or die",
+    "t": "2026-12-21T10:00:44.995860Z",
+    "type": "IMAGE",
+    "rel": 0.209
    }
   ],
   "by_len": {
-   "very short caption": 1.14,
-   "short caption": 0.83
+   "very short caption": 1.05,
+   "short caption": 0.93
   },
   "by_start": {
-   "other opening": 1.02
+   "other opening": 1.03
   }
  },
  "news_used": [

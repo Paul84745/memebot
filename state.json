@@ -32,7 +32,7 @@
    {
     "t": "2026-12-23T21:38:00+00:00",
     "status": "pending",
-    "attempts": 0,
+    "attempts": 1,
     "kind": "dump"
    },
    {
@@ -4858,100 +4858,117 @@
  ],
  "imported_done": true,
  "peers": {
-  "fetched_at": "2026-12-21T20:39:15.394160+00:00",
+  "fetched_at": "2026-12-23T21:39:05.632697+00:00",
   "ok": [
    "memes@lemmy.world",
+   "me_irl@lemmy.world",
    "memes@lemmy.ml"
   ],
-  "n": 92,
+  "n": 96,
   "best": [
    {
     "u": "memes",
-    "er": 1051,
+    "er": 1160,
     "cap": "Marx was right",
     "t": "2026-12-19T13:44:04.905235Z",
     "type": "IMAGE",
-    "rel": 4.987
+    "rel": 4.742
    },
    {
     "u": "memes",
-    "er": 991,
+    "er": 996,
     "cap": "Where does all that surplus value go? \ud83e\udd14",
     "t": "2026-12-18T11:37:02.783191Z",
     "type": "IMAGE",
-    "rel": 4.703
+    "rel": 4.072
    },
    {
     "u": "memes",
-    "er": 899,
-    "cap": "\ud83c\udde8\ud83c\uddfa I dunno...",
-    "t": "2026-12-16T11:36:23.051810Z",
-    "type": "IMAGE",
-    "rel": 4.266
-   },
-   {
-    "u": "memes",
-    "er": 1807,
+    "er": 1825,
     "cap": "Life is fun :)",
     "t": "2026-12-18T16:57:29.566574Z",
     "type": "IMAGE",
-    "rel": 3.455
+    "rel": 3.454
    },
    {
     "u": "memes",
-    "er": 1746,
+    "er": 1755,
     "cap": "American Cops",
     "t": "2026-12-17T23:35:30.690991Z",
     "type": "IMAGE",
-    "rel": 3.339
+    "rel": 3.322
    },
    {
     "u": "memes",
-    "er": 696,
-    "cap": "graveyard \ud83d\ude42\u200d\u2195\ufe0f",
-    "t": "2026-12-16T10:05:08.199449Z",
-    "type": "IMAGE",
-    "rel": 3.303
-   },
-   {
-    "u": "memes",
-    "er": 1622,
-    "cap": "Can't wait to return to 1989 tech level, due to cyber bullshit..",
-    "t": "2026-12-15T18:19:10.528112Z",
-    "type": "IMAGE",
-    "rel": 3.102
-   },
-   {
-    "u": "memes",
-    "er": 1284,
+    "er": 1291,
     "cap": "The word has no meaning",
     "t": "2026-12-17T18:39:58.386659Z",
     "type": "IMAGE",
-    "rel": 2.455
+    "rel": 2.444
    },
    {
     "u": "memes",
-    "er": 1201,
+    "er": 1247,
     "cap": "Been a wild ride in recent times.",
     "t": "2026-12-20T16:44:58.605618Z",
     "type": "IMAGE",
-    "rel": 2.297
+    "rel": 2.36
    },
    {
-    "u": "memes",
-    "er": 423,
-    "cap": "\"Richest\" country in the world",
-    "t": "2026-12-20T23:28:39.743162Z",
+    "u": "me_irl",
+    "er": 450,
+    "cap": "me_irl",
+    "t": "2026-12-20T20:40:24.909206Z",
     "type": "IMAGE",
-    "rel": 2.007
+    "rel": 2.218
    },
    {
     "u": "memes",
-    "er": 1018,
+    "er": 1150,
+    "cap": "Meanwhile on the internet",
+    "t": "2026-12-22T09:05:52.231841Z",
+    "type": "IMAGE",
+    "rel": 2.177
+   },
+   {
+    "u": "memes",
+    "er": 522,
+    "cap": "\ud83c\udde8\ud83c\uddfa All while the US is threatening to invade Cuba",
+    "t": "2026-12-22T12:10:19.991060Z",
+    "type": "IMAGE",
+    "rel": 2.134
+   },
+   {
+    "u": "memes",
+    "er": 490,
+    "cap": "Soviet style anti-homeless architecture",
+    "t": "2026-12-22T04:29:49.383400Z",
+    "type": "IMAGE",
+    "rel": 2.003
+   },
+   {
+    "u": "me_irl",
+    "er": 394,
+    "cap": "me_irl",
+    "t": "2026-12-17T22:24:21.534807Z",
+    "type": "IMAGE",
+    "rel": 1.942
+   },
+   {
+    "u": "memes",
+    "er": 1019,
     "cap": "Anyone got any others?",
     "t": "2026-12-18T15:23:56.897444Z",
     "type": "IMAGE",
-    "rel": 1.947
+    "rel": 1.929
+   },
+   {
+    "u": "memes",
+    "er": 450,
+    "cap": "\"Richest\" country in the world",
+    "t": "2026-12-20T23:28:39.743162Z",
+    "type": "IMAGE",
+    "rel": 1.84
    },
    {
     "u": "memes",
@@ -4959,79 +4976,71 @@
     "cap": "We all have dreams",
     "t": "2026-12-17T13:59:05.827918Z",
     "type": "IMAGE",
-    "rel": 1.826
+    "rel": 1.808
    },
    {
     "u": "memes",
-    "er": 369,
+    "er": 430,
     "cap": "Merry..uh... christmas",
     "t": "2026-12-20T17:50:48.216548Z",
     "type": "IMAGE",
-    "rel": 1.751
+    "rel": 1.758
    },
    {
     "u": "memes",
-    "er": 886,
+    "er": 889,
     "cap": "See into the future",
     "t": "2026-12-17T19:23:36.107030Z",
     "type": "IMAGE",
-    "rel": 1.694
+    "rel": 1.683
    },
    {
     "u": "memes",
-    "er": 322,
-    "cap": "80 years of competition with a system that \u201cdoesn\u2019t work\u201d",
-    "t": "2026-12-17T18:24:48.827516Z",
-    "type": "IMAGE",
-    "rel": 1.528
-   },
-   {
-    "u": "memes",
-    "er": 791,
+    "er": 853,
     "cap": "Red dye #40",
     "t": "2026-12-20T18:35:45.133932Z",
     "type": "IMAGE",
-    "rel": 1.513
+    "rel": 1.615
    },
    {
     "u": "memes",
-    "er": 787,
-    "cap": "Pay us $$$ and we\u2019ll protect your identity for you",
-    "t": "2026-12-16T14:24:10.910697Z",
+    "er": 384,
+    "cap": "\u262d A better world is possible!",
+    "t": "2026-12-23T11:02:55.594238Z",
     "type": "IMAGE",
-    "rel": 1.505
+    "rel": 1.57
    },
    {
     "u": "memes",
-    "er": 775,
+    "er": 776,
     "cap": "Season 1 vs Season 2",
     "t": "2026-12-17T02:51:20.946351Z",
     "type": "IMAGE",
-    "rel": 1.482
+    "rel": 1.469
    },
    {
     "u": "memes",
-    "er": 721,
-    "cap": "Team player",
-    "t": "2026-12-16T13:39:15.357396Z",
+    "er": 737,
+    "cap": "Fight the power! \u270a\ufe0f",
+    "t": "2026-12-22T13:36:13.775364Z",
     "type": "IMAGE",
-    "rel": 1.379
+    "rel": 1.395
    },
    {
     "u": "memes",
-    "er": 693,
+    "er": 701,
     "cap": "Yippee Ki-Yay",
     "t": "2026-12-18T02:04:32.684613Z",
     "type": "IMAGE",
-    "rel": 1.325
+    "rel": 1.327
    },
    {
     "u": "memes",
-    "er": 687,
-    "cap": "Personally im a huge fan of cold air",
-    "t": "2026-12-16T15:19:46.410185Z",
+    "er": 318,
+    "cap": "80 years of competition with a system that \u201cdoesn\u2019t work\u201d",
+    "t": "2026-12-17T18:24:48.827516Z",
     "type": "IMAGE",
-    "rel": 1.314
+    "rel": 1.3
    },
    {
     "u": "memes",
@@ -5039,89 +5048,49 @@
     "cap": "Potatoes \ud83e\udd54",
     "t": "2026-12-17T20:34:26.972154Z",
     "type": "IMAGE",
-    "rel": 1.251
+    "rel": 1.238
    },
    {
     "u": "memes",
-    "er": 258,
-    "cap": "Work parties",
-    "t": "2026-12-19T21:41:37.633415Z",
-    "type": "IMAGE",
-    "rel": 1.224
-   },
-   {
-    "u": "memes",
-    "er": 612,
+    "er": 645,
     "cap": "Better than nothing",
     "t": "2026-12-20T16:10:53.602838Z",
     "type": "IMAGE",
-    "rel": 1.17
+    "rel": 1.221
    },
    {
     "u": "memes",
-    "er": 240,
-    "cap": "Tis the season of christmas trash",
-    "t": "2026-12-18T16:13:25.093702Z",
+    "er": 296,
+    "cap": "Geography of Nowhere",
+    "t": "2026-12-21T22:35:49.900734Z",
     "type": "IMAGE",
-    "rel": 1.139
+    "rel": 1.21
    }
   ],
   "worst": [
    {
     "u": "memes",
-    "er": 11,
-    "cap": "\u266a But do I really feel the way I feel? \u266a",
-    "t": "2026-12-14T21:00:37.460269Z",
-    "type": "IMAGE",
-    "rel": 0.021
-   },
-   {
-    "u": "memes",
-    "er": 15,
-    "cap": "where are we going",
-    "t": "2026-12-14T22:42:35.790669Z",
-    "type": "IMAGE",
-    "rel": 0.029
-   },
-   {
-    "u": "memes",
-    "er": 23,
-    "cap": "Bessent noises intensify",
-    "t": "2026-12-21T02:36:26.819928Z",
-    "type": "IMAGE",
-    "rel": 0.044
-   },
-   {
-    "u": "memes",
-    "er": 28,
+    "er": 30,
     "cap": "An older meme format",
     "t": "2026-12-20T13:23:05.125284Z",
-    "type": "IMAGE",
-    "rel": 0.054
-   },
-   {
-    "u": "memes",
-    "er": 30,
-    "cap": "tammy nooo",
-    "t": "2026-12-21T04:44:48.847737Z",
     "type": "IMAGE",
     "rel": 0.057
    },
    {
     "u": "memes",
-    "er": 15,
-    "cap": "It's a never ending cycle",
-    "t": "2026-12-15T06:10:43.217811Z",
+    "er": 38,
+    "cap": "thonos.png",
+    "t": "2026-12-23T17:47:21.426976Z",
     "type": "IMAGE",
-    "rel": 0.071
+    "rel": 0.072
    },
    {
     "u": "memes",
-    "er": 23,
+    "er": 25,
     "cap": "I don't get why everyone is so mad at Luigi today.",
     "t": "2026-12-19T06:31:48.631508Z",
     "type": "IMAGE",
-    "rel": 0.109
+    "rel": 0.102
    },
    {
     "u": "memes",
@@ -5129,39 +5098,23 @@
     "cap": "[OC] Self discipline is too hard",
     "t": "2026-12-18T22:11:13.402351Z",
     "type": "IMAGE",
-    "rel": 0.128
+    "rel": 0.11
    },
    {
     "u": "memes",
-    "er": 71,
+    "er": 74,
     "cap": "Childproof Water",
     "t": "2026-12-18T05:28:33.436723Z",
     "type": "IMAGE",
-    "rel": 0.136
+    "rel": 0.14
    },
    {
-    "u": "memes",
-    "er": 75,
-    "cap": "Me too",
-    "t": "2026-12-21T14:37:07.516962Z",
-    "type": "IMAGE",
-    "rel": 0.143
-   },
-   {
-    "u": "memes",
+    "u": "me_irl",
     "er": 34,
-    "cap": "A dose of normal, timeless memes.",
-    "t": "2026-12-21T09:51:54.790755Z",
+    "cap": "Me_irl",
+    "t": "2026-12-17T05:30:07.588718Z",
     "type": "IMAGE",
-    "rel": 0.161
-   },
-   {
-    "u": "memes",
-    "er": 91,
-    "cap": "Ready for Rainbow Aslan",
-    "t": "2026-12-18T02:39:30.036522Z",
-    "type": "IMAGE",
-    "rel": 0.174
+    "rel": 0.168
    },
    {
     "u": "memes",
@@ -5169,31 +5122,79 @@
     "cap": "mumble mumble me too",
     "t": "2026-12-17T19:20:35.493610Z",
     "type": "IMAGE",
-    "rel": 0.195
+    "rel": 0.168
    },
    {
     "u": "memes",
-    "er": 44,
-    "cap": "How teenagers look in real life vs teenagers look in hollywood",
-    "t": "2026-12-14T21:57:03.490830Z",
+    "er": 92,
+    "cap": "Aj spik Juropijan. Fajt mi, stupid ingli\u0161men",
+    "t": "2026-12-23T17:47:32.851887Z",
     "type": "IMAGE",
-    "rel": 0.209
+    "rel": 0.174
    },
    {
     "u": "memes",
-    "er": 44,
+    "er": 45,
+    "cap": "A dose of normal, timeless memes.",
+    "t": "2026-12-21T09:51:54.790755Z",
+    "type": "IMAGE",
+    "rel": 0.184
+   },
+   {
+    "u": "memes",
+    "er": 109,
+    "cap": "Santa is real, stfu deniers",
+    "t": "2026-12-23T17:43:27.372679Z",
+    "type": "IMAGE",
+    "rel": 0.206
+   },
+   {
+    "u": "memes",
+    "er": 53,
+    "cap": "Even in afterlife, IE can't resist clicking on one of those pop-ups...",
+    "t": "2026-12-22T00:48:46.345706Z",
+    "type": "IMAGE",
+    "rel": 0.217
+   },
+   {
+    "u": "memes",
+    "er": 119,
+    "cap": "We're all just collections of molecules and atoms interacting with each other",
+    "t": "2026-12-23T17:40:16.031240Z",
+    "type": "IMAGE",
+    "rel": 0.225
+   },
+   {
+    "u": "memes",
+    "er": 127,
+    "cap": "climate struggle means class struggle",
+    "t": "2026-12-23T20:35:23.577111Z",
+    "type": "IMAGE",
+    "rel": 0.24
+   },
+   {
+    "u": "memes",
+    "er": 64,
     "cap": "Squat or die",
     "t": "2026-12-21T10:00:44.995860Z",
     "type": "IMAGE",
-    "rel": 0.209
+    "rel": 0.262
+   },
+   {
+    "u": "memes",
+    "er": 139,
+    "cap": "Anyone else completely checked out?",
+    "t": "2026-12-23T08:08:04.521642Z",
+    "type": "IMAGE",
+    "rel": 0.263
    }
   ],
   "by_len": {
    "very short caption": 1.05,
-   "short caption": 0.93
+   "short caption": 0.89
   },
   "by_start": {
-   "other opening": 1.03
+   "other opening": 1.01
   }
  },
  "news_used": [

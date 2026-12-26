@@ -15,7 +15,7 @@
    {
     "t": "2026-12-26T13:34:00+00:00",
     "status": "pending",
-    "attempts": 0,
+    "attempts": 1,
     "kind": "story"
    },
    {
@@ -5245,18 +5245,10 @@
   "EPFO WhatsApp service goes viral with 1 crore users in 14 days: How to check PF balance, download passbook"
  ],
  "trends": {
-  "fetched_at": "2026-12-23T10:48:30.474840+00:00",
+  "fetched_at": "2026-12-26T14:16:01.909639+00:00",
   "styles": [
    {
-    "query": "jersey club",
-    "moods": [
-     "bouncy",
-     "hype"
-    ],
-    "fx": "none"
-   },
-   {
-    "query": "afrobeats",
+    "query": "amapiano",
     "moods": [
      "upbeat",
      "bouncy"
@@ -5264,45 +5256,44 @@
     "fx": "none"
    },
    {
-    "query": "hyperpop",
+    "query": "jersey club",
+    "moods": [
+     "hype",
+     "bouncy"
+    ],
+    "fx": "none"
+   },
+   {
+    "query": "dancehall",
+    "moods": [
+     "hype",
+     "upbeat"
+    ],
+    "fx": "none"
+   },
+   {
+    "query": "afrobeat",
     "moods": [
      "upbeat",
-     "awkward",
      "wholesome"
     ],
     "fx": "none"
    },
    {
-    "query": "hip hop",
+    "query": "hyperpop",
     "moods": [
      "hype",
-     "dramatic"
+     "awkward"
     ],
-    "fx": "none"
+    "fx": "sped_up"
    },
    {
     "query": "lofi",
     "moods": [
      "chill",
-     "wholesome"
-    ],
-    "fx": "none"
-   },
-   {
-    "query": "ambient",
-    "moods": [
-     "chill",
      "sad"
     ],
     "fx": "slowed_reverb"
-   },
-   {
-    "query": "trap",
-    "moods": [
-     "hype",
-     "dramatic"
-    ],
-    "fx": "none"
    },
    {
     "query": "phonk",

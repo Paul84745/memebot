@@ -31,8 +31,8 @@
    },
    {
     "t": "2026-12-27T19:30:00+00:00",
-    "status": "pending",
-    "attempts": 3
+    "status": "skipped",
+    "attempts": 4
    },
    {
     "t": "2026-12-27T20:45:00+00:00",

@@ -37,7 +37,7 @@
    {
     "t": "2026-12-27T20:45:00+00:00",
     "status": "pending",
-    "attempts": 1,
+    "attempts": 2,
     "kind": "dump"
    }
   ],
@@ -4858,86 +4858,77 @@
  ],
  "imported_done": true,
  "peers": {
-  "fetched_at": "2026-12-25T21:39:06.319791+00:00",
+  "fetched_at": "2026-12-27T23:24:07.756831+00:00",
   "ok": [
    "memes@lemmy.world",
-   "me_irl@lemmy.world",
    "memes@lemmy.ml",
    "funny@lemmy.world"
   ],
-  "n": 110,
+  "n": 96,
   "best": [
    {
     "u": "memes",
-    "er": 1352,
+    "er": 1849,
     "cap": "What was he doing? \ud83e\udd14",
     "t": "2026-12-24T14:42:15.368206Z",
     "type": "IMAGE",
-    "rel": 4.98
+    "rel": 6.561
    },
    {
     "u": "memes",
-    "er": 1166,
-    "cap": "Marx was right",
-    "t": "2026-12-19T13:44:04.905235Z",
-    "type": "IMAGE",
-    "rel": 4.295
-   },
-   {
-    "u": "memes",
-    "er": 1063,
+    "er": 1076,
     "cap": "\u262d A better world is possible!",
     "t": "2026-12-23T11:02:55.594238Z",
     "type": "IMAGE",
-    "rel": 3.916
+    "rel": 3.818
    },
    {
     "u": "funny",
-    "er": 1716,
+    "er": 1728,
     "cap": "Keyboard cleaning mode",
     "t": "2026-12-22T14:42:36.654527Z",
     "type": "IMAGE",
-    "rel": 3.341
+    "rel": 3.355
    },
    {
     "u": "memes",
-    "er": 1640,
+    "er": 1761,
     "cap": "climate struggle means class struggle",
     "t": "2026-12-23T20:35:23.577111Z",
     "type": "IMAGE",
-    "rel": 3.154
+    "rel": 3.186
    },
    {
     "u": "memes",
-    "er": 1430,
+    "er": 1599,
     "cap": "Silent night.... Wholly Night!",
     "t": "2026-12-24T21:38:11.727375Z",
     "type": "IMAGE",
-    "rel": 2.75
+    "rel": 2.893
    },
    {
     "u": "funny",
-    "er": 1275,
+    "er": 1288,
     "cap": "Psychological damage",
     "t": "2026-12-23T15:38:54.678676Z",
     "type": "IMAGE",
-    "rel": 2.482
+    "rel": 2.5
    },
    {
     "u": "memes",
-    "er": 1261,
-    "cap": "Been a wild ride in recent times.",
-    "t": "2026-12-20T16:44:58.605618Z",
+    "er": 642,
+    "cap": "What was the last innovative thing you enjoyed in the last 5 years?",
+    "t": "2026-12-24T16:17:00.307841Z",
     "type": "IMAGE",
-    "rel": 2.425
+    "rel": 2.278
    },
    {
-    "u": "me_irl",
-    "er": 454,
-    "cap": "me_irl",
-    "t": "2026-12-20T20:40:24.909206Z",
+    "u": "memes",
+    "er": 1231,
+    "cap": "Christmas wish",
+    "t": "2026-12-25T07:17:38.802594Z",
     "type": "IMAGE",
-    "rel": 2.416
+    "rel": 2.227
    },
    {
     "u": "memes",
@@ -4945,145 +4936,145 @@
     "cap": "Meanwhile on the internet",
     "t": "2026-12-22T09:05:52.231841Z",
     "type": "IMAGE",
-    "rel": 2.358
+    "rel": 2.218
    },
    {
     "u": "memes",
-    "er": 593,
-    "cap": "What was the last innovative thing you enjoyed in the last 5 years?",
-    "t": "2026-12-24T16:17:00.307841Z",
-    "type": "IMAGE",
-    "rel": 2.184
-   },
-   {
-    "u": "memes",
-    "er": 563,
+    "er": 574,
     "cap": "\ud83c\udde8\ud83c\uddfa All while the US is threatening to invade Cuba",
     "t": "2026-12-22T12:10:19.991060Z",
     "type": "IMAGE",
-    "rel": 2.074
+    "rel": 2.037
    },
    {
     "u": "funny",
-    "er": 1011,
+    "er": 1016,
     "cap": "The Public",
     "t": "2026-12-21T13:44:47.063942Z",
     "type": "IMAGE",
-    "rel": 1.968
+    "rel": 1.972
    },
    {
     "u": "memes",
-    "er": 534,
+    "er": 538,
     "cap": "Soviet style anti-homeless architecture",
     "t": "2026-12-22T04:29:49.383400Z",
     "type": "IMAGE",
-    "rel": 1.967
+    "rel": 1.909
    },
    {
     "u": "memes",
-    "er": 868,
-    "cap": "Christmas wish",
-    "t": "2026-12-25T07:17:38.802594Z",
+    "er": 967,
+    "cap": "Everywhere I go...bots",
+    "t": "2026-12-25T15:21:36.831263Z",
     "type": "IMAGE",
-    "rel": 1.669
+    "rel": 1.75
    },
    {
     "u": "memes",
-    "er": 452,
+    "er": 453,
     "cap": "\"Richest\" country in the world",
     "t": "2026-12-20T23:28:39.743162Z",
     "type": "IMAGE",
-    "rel": 1.665
+    "rel": 1.607
    },
    {
     "u": "memes",
-    "er": 854,
-    "cap": "Red dye #40",
-    "t": "2026-12-20T18:35:45.133932Z",
-    "type": "IMAGE",
-    "rel": 1.642
-   },
-   {
-    "u": "memes",
-    "er": 426,
-    "cap": "Merry..uh... christmas",
-    "t": "2026-12-20T17:50:48.216548Z",
-    "type": "IMAGE",
-    "rel": 1.569
-   },
-   {
-    "u": "memes",
-    "er": 415,
+    "er": 432,
     "cap": "Happy holidays",
     "t": "2026-12-24T17:21:16.410262Z",
     "type": "IMAGE",
-    "rel": 1.529
+    "rel": 1.533
    },
    {
     "u": "memes",
-    "er": 782,
+    "er": 822,
+    "cap": "Tis the Season!",
+    "t": "2026-12-26T01:39:21.496300Z",
+    "type": "IMAGE",
+    "rel": 1.487
+   },
+   {
+    "u": "memes",
+    "er": 812,
     "cap": "Get ready...",
     "t": "2026-12-24T14:01:03.690399Z",
     "type": "IMAGE",
-    "rel": 1.504
+    "rel": 1.469
    },
    {
     "u": "memes",
-    "er": 782,
+    "er": 788,
     "cap": "It used to be colder at least. Now it's just autumn from October to March.",
     "t": "2026-12-23T13:37:54.221858Z",
     "type": "IMAGE",
-    "rel": 1.504
+    "rel": 1.426
    },
    {
     "u": "memes",
-    "er": 754,
+    "er": 760,
     "cap": "Fight the power! \u270a\ufe0f",
     "t": "2026-12-22T13:36:13.775364Z",
     "type": "IMAGE",
-    "rel": 1.45
+    "rel": 1.375
    },
    {
     "u": "memes",
-    "er": 707,
-    "cap": "Mug Alignment",
-    "t": "2026-12-23T12:01:50.204516Z",
-    "type": "IMAGE",
-    "rel": 1.36
-   },
-   {
-    "u": "memes",
-    "er": 695,
-    "cap": "Cat's Perspective",
-    "t": "2026-12-24T14:25:07.848512Z",
-    "type": "IMAGE",
-    "rel": 1.336
-   },
-   {
-    "u": "memes",
-    "er": 675,
+    "er": 747,
     "cap": "Merry Newtonmas Eve",
     "t": "2026-12-24T22:02:51.920027Z",
     "type": "IMAGE",
-    "rel": 1.298
+    "rel": 1.352
+   },
+   {
+    "u": "memes",
+    "er": 726,
+    "cap": "Cat's Perspective",
+    "t": "2026-12-24T14:25:07.848512Z",
+    "type": "IMAGE",
+    "rel": 1.314
+   },
+   {
+    "u": "memes",
+    "er": 725,
+    "cap": "BREAKING NEWS:",
+    "t": "2026-12-25T00:39:33.294127Z",
+    "type": "IMAGE",
+    "rel": 1.312
+   },
+   {
+    "u": "memes",
+    "er": 718,
+    "cap": "Mug Alignment",
+    "t": "2026-12-23T12:01:50.204516Z",
+    "type": "IMAGE",
+    "rel": 1.299
+   },
+   {
+    "u": "memes",
+    "er": 710,
+    "cap": "Totes me",
+    "t": "2026-12-26T15:14:25.747922Z",
+    "type": "IMAGE",
+    "rel": 1.285
+   },
+   {
+    "u": "memes",
+    "er": 678,
+    "cap": "Ho Ho",
+    "t": "2026-12-24T14:44:02.795958Z",
+    "type": "IMAGE",
+    "rel": 1.227
    }
   ],
   "worst": [
    {
     "u": "memes",
-    "er": 4,
-    "cap": "The nightmares Cheeto has about the name of the Gulf.",
-    "t": "2026-12-25T19:46:59.878197Z",
-    "type": "IMAGE",
-    "rel": 0.015
-   },
-   {
-    "u": "memes",
-    "er": 12,
+    "er": 13,
     "cap": "\"Ask a child to draw a reindeer and watch it reach for the red.\"",
     "t": "2026-12-24T18:46:31.115685Z",
     "type": "IMAGE",
-    "rel": 0.044
+    "rel": 0.046
    },
    {
     "u": "funny",
@@ -5094,68 +5085,36 @@
     "rel": 0.049
    },
    {
-    "u": "funny",
-    "er": 30,
-    "cap": "Somebody had to approve this plush rocket",
-    "t": "2026-12-25T19:58:45.836444Z",
+    "u": "memes",
+    "er": 16,
+    "cap": "Nordic Economic Model",
+    "t": "2026-12-27T22:43:53.856827Z",
     "type": "IMAGE",
-    "rel": 0.058
+    "rel": 0.057
    },
    {
     "u": "memes",
-    "er": 20,
-    "cap": "How it be",
-    "t": "2026-12-25T20:43:14.647402Z",
+    "er": 18,
+    "cap": "The nightmares Cheeto has about the name of the Gulf.",
+    "t": "2026-12-25T19:46:59.878197Z",
     "type": "IMAGE",
-    "rel": 0.074
+    "rel": 0.064
    },
    {
     "u": "memes",
-    "er": 21,
+    "er": 22,
     "cap": "Common crackkker L",
     "t": "2026-12-24T09:44:26.360186Z",
     "type": "IMAGE",
-    "rel": 0.077
+    "rel": 0.078
    },
    {
     "u": "memes",
-    "er": 25,
-    "cap": "I don't get why everyone is so mad at Luigi today.",
-    "t": "2026-12-19T06:31:48.631508Z",
-    "type": "IMAGE",
-    "rel": 0.092
-   },
-   {
-    "u": "memes",
-    "er": 27,
-    "cap": "[OC] Self discipline is too hard",
-    "t": "2026-12-18T22:11:13.402351Z",
-    "type": "IMAGE",
-    "rel": 0.099
-   },
-   {
-    "u": "memes",
-    "er": 70,
-    "cap": "Luigi lying ive seen his type!!",
-    "t": "2026-12-23T22:29:10.751671Z",
-    "type": "IMAGE",
-    "rel": 0.135
-   },
-   {
-    "u": "funny",
-    "er": 70,
-    "cap": "Not sure what they should get",
-    "t": "2026-12-25T19:39:26.235153Z",
-    "type": "IMAGE",
-    "rel": 0.136
-   },
-   {
-    "u": "memes",
-    "er": 38,
+    "er": 42,
     "cap": "We all know somebody like this...",
     "t": "2026-12-24T03:15:57.187580Z",
     "type": "IMAGE",
-    "rel": 0.14
+    "rel": 0.149
    },
    {
     "u": "memes",
@@ -5163,36 +5122,76 @@
     "cap": "A dose of normal, timeless memes.",
     "t": "2026-12-21T09:51:54.790755Z",
     "type": "IMAGE",
-    "rel": 0.166
-   },
-   {
-    "u": "funny",
-    "er": 99,
-    "cap": "States where you can legally name your child Santa Claus",
-    "t": "2026-12-25T15:42:48.534679Z",
-    "type": "IMAGE",
-    "rel": 0.193
+    "rel": 0.16
    },
    {
     "u": "memes",
-    "er": 57,
+    "er": 45,
+    "cap": "Is there a name for this phenomenon?",
+    "t": "2026-12-26T13:03:41.603029Z",
+    "type": "IMAGE",
+    "rel": 0.16
+   },
+   {
+    "u": "memes",
+    "er": 58,
     "cap": "Even in afterlife, IE can't resist clicking on one of those pop-ups...",
     "t": "2026-12-22T00:48:46.345706Z",
+    "type": "IMAGE",
+    "rel": 0.206
+   },
+   {
+    "u": "funny",
+    "er": 108,
+    "cap": "Somebody had to approve this plush rocket",
+    "t": "2026-12-25T19:58:45.836444Z",
     "type": "IMAGE",
     "rel": 0.21
    },
    {
     "u": "memes",
-    "er": 110,
-    "cap": "For a limited time only, if you call right now!",
-    "t": "2026-12-25T19:41:19.528472Z",
+    "er": 65,
+    "cap": "Squat or die",
+    "t": "2026-12-21T10:00:44.995860Z",
     "type": "IMAGE",
-    "rel": 0.212
+    "rel": 0.231
+   },
+   {
+    "u": "funny",
+    "er": 119,
+    "cap": "Mewy chwismas",
+    "t": "2026-12-26T04:42:37.583310Z",
+    "type": "IMAGE",
+    "rel": 0.231
+   },
+   {
+    "u": "memes",
+    "er": 132,
+    "cap": "thonos.png",
+    "t": "2026-12-23T17:47:21.426976Z",
+    "type": "IMAGE",
+    "rel": 0.239
+   },
+   {
+    "u": "memes",
+    "er": 137,
+    "cap": "knowing me i not only will never start the animation, but i won't write down my idea and i'll eventually forget about it",
+    "t": "2026-12-27T19:37:39.392391Z",
+    "type": "IMAGE",
+    "rel": 0.248
+   },
+   {
+    "u": "funny",
+    "er": 145,
+    "cap": "Happy peak day to those who celebrate",
+    "t": "2026-12-23T16:55:08.013027Z",
+    "type": "IMAGE",
+    "rel": 0.281
    }
   ],
   "by_len": {
-   "short caption": 0.81,
-   "very short caption": 1.11
+   "short caption": 0.84,
+   "very short caption": 1.13
   },
   "by_start": {
    "other opening": 1.02

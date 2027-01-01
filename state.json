@@ -1,47 +1,47 @@
 {
  "schedule": {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "slots": [
    {
-    "t": "2026-12-31T09:00:00+00:00",
-    "status": "skipped",
-    "attempts": 1
+    "t": "2027-01-01T06:28:00+00:00",
+    "status": "pending",
+    "attempts": 0
    },
    {
-    "t": "2026-12-31T12:37:00+00:00",
-    "status": "skipped",
-    "attempts": 4,
+    "t": "2027-01-01T12:20:00+00:00",
+    "status": "pending",
+    "attempts": 0,
     "kind": "story"
    },
    {
-    "t": "2026-12-31T13:43:00+00:00",
-    "status": "skipped",
-    "attempts": 4
+    "t": "2027-01-01T13:35:00+00:00",
+    "status": "pending",
+    "attempts": 0
    },
    {
-    "t": "2026-12-31T16:18:00+00:00",
-    "status": "skipped",
-    "attempts": 4
+    "t": "2027-01-01T17:56:00+00:00",
+    "status": "pending",
+    "attempts": 0
    },
    {
-    "t": "2026-12-31T18:54:00+00:00",
-    "status": "skipped",
-    "attempts": 4
-   },
-   {
-    "t": "2026-12-31T20:06:00+00:00",
-    "status": "skipped",
-    "attempts": 4
-   },
-   {
-    "t": "2026-12-31T20:50:00+00:00",
-    "status": "skipped",
-    "attempts": 4,
+    "t": "2027-01-01T18:50:00+00:00",
+    "status": "pending",
+    "attempts": 0,
     "kind": "story"
+   },
+   {
+    "t": "2027-01-01T19:39:00+00:00",
+    "status": "pending",
+    "attempts": 0
+   },
+   {
+    "t": "2027-01-01T20:30:00+00:00",
+    "status": "pending",
+    "attempts": 0
    }
   ],
-  "dump_checked": "2026-12-31",
-  "stories_date": "2026-12-31"
+  "dump_checked": "2027-01-01",
+  "stories_date": "2027-01-01"
  },
  "history": [
   {
@@ -4857,231 +4857,247 @@
  ],
  "imported_done": true,
  "peers": {
-  "fetched_at": "2026-12-30T01:32:06.910842+00:00",
+  "fetched_at": "2027-01-01T04:00:07.911213+00:00",
   "ok": [
    "memes@lemmy.world",
    "me_irl@lemmy.world",
    "memes@lemmy.ml"
   ],
-  "n": 91,
+  "n": 86,
   "best": [
    {
     "u": "memes",
-    "er": 1858,
-    "cap": "What was he doing? \ud83e\udd14",
-    "t": "2026-12-24T14:42:15.368206Z",
-    "type": "IMAGE",
-    "rel": 6.023
-   },
-   {
-    "u": "memes",
-    "er": 1261,
+    "er": 1302,
     "cap": "**\ud83c\udde8\ud83c\uddfa NO WAR ON CUBA!**",
     "t": "2026-12-28T10:36:01.520300Z",
     "type": "IMAGE",
-    "rel": 4.088
+    "rel": 6.52
    },
    {
     "u": "me_irl",
-    "er": 1052,
+    "er": 1054,
     "cap": "me_irl",
     "t": "2026-12-25T20:30:53.863035Z",
     "type": "IMAGE",
-    "rel": 4.001
+    "rel": 3.796
    },
    {
     "u": "memes",
-    "er": 1086,
-    "cap": "\u262d A better world is possible!",
-    "t": "2026-12-23T11:02:55.594238Z",
-    "type": "IMAGE",
-    "rel": 3.52
-   },
-   {
-    "u": "memes",
-    "er": 1768,
-    "cap": "climate struggle means class struggle",
-    "t": "2026-12-23T20:35:23.577111Z",
-    "type": "IMAGE",
-    "rel": 3.225
-   },
-   {
-    "u": "memes",
-    "er": 1624,
-    "cap": "Silent night.... Wholly Night!",
-    "t": "2026-12-24T21:38:11.727375Z",
-    "type": "IMAGE",
-    "rel": 2.963
-   },
-   {
-    "u": "memes",
-    "er": 1236,
+    "er": 1237,
     "cap": "Christmas wish",
     "t": "2026-12-25T07:17:38.802594Z",
     "type": "IMAGE",
-    "rel": 2.255
+    "rel": 3.19
    },
    {
     "u": "memes",
-    "er": 653,
-    "cap": "What was the last innovative thing you enjoyed in the last 5 years?",
-    "t": "2026-12-24T16:17:00.307841Z",
-    "type": "IMAGE",
-    "rel": 2.117
-   },
-   {
-    "u": "memes",
-    "er": 1097,
+    "er": 1112,
     "cap": "They are smashing",
     "t": "2026-12-27T16:09:34.116228Z",
     "type": "IMAGE",
-    "rel": 2.001
+    "rel": 2.867
    },
    {
     "u": "memes",
-    "er": 976,
+    "er": 526,
+    "cap": "American Civic Religion",
+    "t": "2026-12-30T02:33:24.031842Z",
+    "type": "IMAGE",
+    "rel": 2.634
+   },
+   {
+    "u": "memes",
+    "er": 977,
     "cap": "Everywhere I go...bots",
     "t": "2026-12-25T15:21:36.831263Z",
     "type": "IMAGE",
-    "rel": 1.78
-   },
-   {
-    "u": "me_irl",
-    "er": 434,
-    "cap": "me_irl",
-    "t": "2026-12-28T02:17:55.635839Z",
-    "type": "IMAGE",
-    "rel": 1.651
+    "rel": 2.519
    },
    {
     "u": "memes",
-    "er": 845,
-    "cap": "Tis the Season!",
-    "t": "2026-12-26T01:39:21.496300Z",
-    "type": "IMAGE",
-    "rel": 1.541
-   },
-   {
-    "u": "memes",
-    "er": 819,
-    "cap": "Get ready...",
-    "t": "2026-12-24T14:01:03.690399Z",
-    "type": "IMAGE",
-    "rel": 1.494
-   },
-   {
-    "u": "memes",
-    "er": 791,
-    "cap": "It used to be colder at least. Now it's just autumn from October to March.",
-    "t": "2026-12-23T13:37:54.221858Z",
-    "type": "IMAGE",
-    "rel": 1.443
-   },
-   {
-    "u": "memes",
-    "er": 444,
+    "er": 462,
     "cap": "Vegans \"forcing their way of life\" on you",
     "t": "2026-12-26T13:27:47.532465Z",
     "type": "IMAGE",
-    "rel": 1.439
+    "rel": 2.314
    },
    {
     "u": "memes",
-    "er": 437,
-    "cap": "Happy holidays",
-    "t": "2026-12-24T17:21:16.410262Z",
+    "er": 460,
+    "cap": "If it doesn't work, why don't you let it fail on its own?",
+    "t": "2026-12-31T04:26:01.693165Z",
     "type": "IMAGE",
-    "rel": 1.417
+    "rel": 2.304
    },
    {
     "u": "memes",
-    "er": 756,
+    "er": 848,
+    "cap": "Tis the Season!",
+    "t": "2026-12-26T01:39:21.496300Z",
+    "type": "IMAGE",
+    "rel": 2.187
+   },
+   {
+    "u": "memes",
+    "er": 806,
+    "cap": "It was... a different time?",
+    "t": "2026-12-29T14:26:55.583646Z",
+    "type": "IMAGE",
+    "rel": 2.078
+   },
+   {
+    "u": "memes",
+    "er": 762,
     "cap": "Waste nothing",
     "t": "2026-12-27T15:21:45.721401Z",
     "type": "IMAGE",
-    "rel": 1.379
-   },
-   {
-    "u": "memes",
-    "er": 751,
-    "cap": "Merry Newtonmas Eve",
-    "t": "2026-12-24T22:02:51.920027Z",
-    "type": "IMAGE",
-    "rel": 1.37
-   },
-   {
-    "u": "memes",
-    "er": 732,
-    "cap": "Cat's Perspective",
-    "t": "2026-12-24T14:25:07.848512Z",
-    "type": "IMAGE",
-    "rel": 1.335
+    "rel": 1.965
    },
    {
     "u": "memes",
     "er": 728,
-    "cap": "BREAKING NEWS:",
-    "t": "2026-12-25T00:39:33.294127Z",
-    "type": "IMAGE",
-    "rel": 1.328
-   },
-   {
-    "u": "memes",
-    "er": 724,
     "cap": "Totes me",
     "t": "2026-12-26T15:14:25.747922Z",
     "type": "IMAGE",
-    "rel": 1.321
+    "rel": 1.877
    },
    {
     "u": "memes",
-    "er": 723,
-    "cap": "Mug Alignment",
-    "t": "2026-12-23T12:01:50.204516Z",
+    "er": 698,
+    "cap": "Look at them go",
+    "t": "2026-12-29T14:35:26.348634Z",
     "type": "IMAGE",
-    "rel": 1.319
+    "rel": 1.8
+   },
+   {
+    "u": "memes",
+    "er": 617,
+    "cap": "*evil laughter*",
+    "t": "2026-12-28T17:24:07.737745Z",
+    "type": "IMAGE",
+    "rel": 1.591
    },
    {
     "u": "me_irl",
-    "er": 339,
+    "er": 437,
+    "cap": "me_irl",
+    "t": "2026-12-28T02:17:55.635839Z",
+    "type": "IMAGE",
+    "rel": 1.574
+   },
+   {
+    "u": "memes",
+    "er": 605,
+    "cap": "Put me in the computer already",
+    "t": "2026-12-31T13:25:42.309105Z",
+    "type": "IMAGE",
+    "rel": 1.56
+   },
+   {
+    "u": "memes",
+    "er": 581,
+    "cap": "Gift wrapping",
+    "t": "2026-12-25T23:58:43.132128Z",
+    "type": "IMAGE",
+    "rel": 1.498
+   },
+   {
+    "u": "memes",
+    "er": 572,
+    "cap": "Turnabout",
+    "t": "2026-12-31T13:26:50.177665Z",
+    "type": "IMAGE",
+    "rel": 1.475
+   },
+   {
+    "u": "memes",
+    "er": 530,
+    "cap": "Haven\u2019t heard anyone say 2027 is gonna be their year",
+    "t": "2026-12-31T00:04:48.168963Z",
+    "type": "IMAGE",
+    "rel": 1.367
+   },
+   {
+    "u": "memes",
+    "er": 268,
+    "cap": "I know I'm not the only one \u262d",
+    "t": "2026-12-30T12:57:49.869779Z",
+    "type": "IMAGE",
+    "rel": 1.342
+   },
+   {
+    "u": "memes",
+    "er": 266,
+    "cap": "**\ud83c\udde8\ud83c\uddfa NO MORE US AGGRESSION ON CUBA!**",
+    "t": "2026-12-29T12:11:51.235889Z",
+    "type": "IMAGE",
+    "rel": 1.332
+   },
+   {
+    "u": "memes",
+    "er": 501,
+    "cap": "Tis the Season",
+    "t": "2026-12-25T22:52:22.034328Z",
+    "type": "IMAGE",
+    "rel": 1.292
+   },
+   {
+    "u": "me_irl",
+    "er": 342,
     "cap": "me_irl",
     "t": "2026-12-26T00:28:50.791999Z",
     "type": "IMAGE",
-    "rel": 1.289
+    "rel": 1.232
    },
    {
     "u": "memes",
-    "er": 683,
-    "cap": "Ho Ho",
-    "t": "2026-12-24T14:44:02.795958Z",
+    "er": 227,
+    "cap": "I'll never be HIM",
+    "t": "2026-12-26T14:34:07.770234Z",
     "type": "IMAGE",
-    "rel": 1.246
+    "rel": 1.137
    },
    {
     "u": "memes",
-    "er": 630,
-    "cap": "It was... a different time?",
-    "t": "2026-12-29T14:26:55.583646Z",
+    "er": 438,
+    "cap": "Who is working over the holidays?",
+    "t": "2026-12-25T05:10:05.460287Z",
     "type": "IMAGE",
-    "rel": 1.149
+    "rel": 1.129
    }
   ],
   "worst": [
    {
     "u": "memes",
-    "er": 6,
-    "cap": "Congradulations",
-    "t": "2026-12-30T00:54:08.106232Z",
+    "er": 2,
+    "cap": "\"You're a vegetarian? What is that like?\"",
+    "t": "2027-01-01T03:56:30.509518Z",
     "type": "IMAGE",
-    "rel": 0.019
+    "rel": 0.005
    },
    {
     "u": "memes",
-    "er": 13,
-    "cap": "\"Ask a child to draw a reindeer and watch it reach for the red.\"",
-    "t": "2026-12-24T18:46:31.115685Z",
+    "er": 2,
+    "cap": "2027 Ends 2026 Begins",
+    "t": "2027-01-01T00:28:46.214438Z",
     "type": "IMAGE",
-    "rel": 0.042
+    "rel": 0.005
+   },
+   {
+    "u": "memes",
+    "er": 23,
+    "cap": "anyone has \"you should smile more\" meme?",
+    "t": "2026-12-25T12:35:34.139250Z",
+    "type": "IMAGE",
+    "rel": 0.059
+   },
+   {
+    "u": "memes",
+    "er": 14,
+    "cap": "Diamond industry be like:",
+    "t": "2026-12-29T09:10:05.166936Z",
+    "type": "IMAGE",
+    "rel": 0.07
    },
    {
     "u": "memes",
@@ -5089,23 +5105,55 @@
     "cap": "The nightmares Cheeto has about the name of the Gulf.",
     "t": "2026-12-25T19:46:59.878197Z",
     "type": "IMAGE",
-    "rel": 0.058
+    "rel": 0.09
    },
    {
     "u": "memes",
-    "er": 23,
-    "cap": "Common crackkker L",
-    "t": "2026-12-24T09:44:26.360186Z",
+    "er": 21,
+    "cap": "Title - 01/01/2027",
+    "t": "2026-12-31T21:31:54.876534Z",
     "type": "IMAGE",
-    "rel": 0.075
+    "rel": 0.105
    },
    {
     "u": "memes",
-    "er": 43,
-    "cap": "We all know somebody like this...",
-    "t": "2026-12-24T03:15:57.187580Z",
+    "er": 47,
+    "cap": "tis the season",
+    "t": "2026-12-26T18:02:26.810530Z",
     "type": "IMAGE",
-    "rel": 0.139
+    "rel": 0.121
+   },
+   {
+    "u": "memes",
+    "er": 56,
+    "cap": "I'm still in 2019. That's 2019 syndrome",
+    "t": "2026-12-31T09:54:16.543835Z",
+    "type": "IMAGE",
+    "rel": 0.144
+   },
+   {
+    "u": "memes",
+    "er": 30,
+    "cap": "I need to find another topic.",
+    "t": "2026-12-31T03:52:15.980578Z",
+    "type": "IMAGE",
+    "rel": 0.15
+   },
+   {
+    "u": "memes",
+    "er": 40,
+    "cap": "The Good, the bad, and the ugly",
+    "t": "2026-12-30T04:06:19.280273Z",
+    "type": "IMAGE",
+    "rel": 0.2
+   },
+   {
+    "u": "memes",
+    "er": 86,
+    "cap": "Hell is other people",
+    "t": "2026-12-31T18:40:00.065970Z",
+    "type": "IMAGE",
+    "rel": 0.222
    },
    {
     "u": "memes",
@@ -5113,87 +5161,39 @@
     "cap": "Is there a name for this phenomenon?",
     "t": "2026-12-26T13:03:41.603029Z",
     "type": "IMAGE",
-    "rel": 0.149
+    "rel": 0.23
    },
    {
     "u": "memes",
-    "er": 123,
-    "cap": "Silly stain headed..",
-    "t": "2026-12-27T21:52:47.466452Z",
+    "er": 48,
+    "cap": "Totally not getting emotional over Coyote vs. ACME again now that the official screenplay and script was released... oh my poor heart \ud83e\udd79\ud83d\udc95",
+    "t": "2026-12-30T09:04:50.293180Z",
     "type": "IMAGE",
-    "rel": 0.224
+    "rel": 0.24
    },
    {
     "u": "me_irl",
-    "er": 59,
+    "er": 68,
     "cap": "me_irl",
     "t": "2026-12-29T09:31:35.248345Z",
     "type": "IMAGE",
-    "rel": 0.224
+    "rel": 0.245
    },
    {
     "u": "memes",
-    "er": 137,
-    "cap": "thonos.png",
-    "t": "2026-12-23T17:47:21.426976Z",
+    "er": 97,
+    "cap": "Heard its pretty dark gotta get mentally prepared.",
+    "t": "2026-12-26T02:42:25.515289Z",
     "type": "IMAGE",
     "rel": 0.25
-   },
-   {
-    "u": "memes",
-    "er": 82,
-    "cap": "The Empire is feverishly manufacturing consent",
-    "t": "2026-12-28T09:17:08.103264Z",
-    "type": "IMAGE",
-    "rel": 0.266
-   },
-   {
-    "u": "memes",
-    "er": 90,
-    "cap": "UK's Andy Burnham: \"The fact that Russia cannot govern without coercion exposes the weakness of its claims to this territory.\"",
-    "t": "2026-12-24T06:21:33.850844Z",
-    "type": "IMAGE",
-    "rel": 0.292
-   },
-   {
-    "u": "memes",
-    "er": 163,
-    "cap": "Anyone else completely checked out?",
-    "t": "2026-12-23T08:08:04.521642Z",
-    "type": "IMAGE",
-    "rel": 0.297
-   },
-   {
-    "u": "memes",
-    "er": 166,
-    "cap": "Smiles, everyone. SMILES!",
-    "t": "2026-12-28T17:02:08.670868Z",
-    "type": "IMAGE",
-    "rel": 0.303
-   },
-   {
-    "u": "me_irl",
-    "er": 93,
-    "cap": "Me_irl",
-    "t": "2026-12-26T05:10:12.194533Z",
-    "type": "IMAGE",
-    "rel": 0.354
-   },
-   {
-    "u": "me_irl",
-    "er": 97,
-    "cap": "me\ud83d\ude29irl",
-    "t": "2026-12-29T22:17:16.596118Z",
-    "type": "IMAGE",
-    "rel": 0.369
    }
   ],
   "by_len": {
-   "short caption": 0.85,
-   "very short caption": 1.09
+   "very short caption": 1.14,
+   "short caption": 0.76
   },
   "by_start": {
-   "other opening": 1.01
+   "other opening": 1.0
   }
  },
  "news_used": [
